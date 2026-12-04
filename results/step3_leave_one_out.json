@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETED",
+  "timestamp": "2026-11-17 22:16:15",
+  "seen_window": [
+    150,
+    7800
+  ],
+  "unseen_window": [
+    7800,
+    10500
+  ],
+  "unseen_function": "MixColumns",
+  "seen_regions": {
+    "shared_waveform_r2": 0.5187838080419572,
+    "per_trace_r": 0.7537106690221017
+  },
+  "unseen_region_evaluation": {
+    "pipeline_model": {
+      "shared_waveform_r2": -1.4993682014423864,
+      "per_trace_r": 0.005154346430662058,
+      "rmse_mv": 9.729205254211495
+    },
+    "baseline_model": {
+      "shared_waveform_r2": -0.47948699388736005,
+      "per_trace_r": -0.029504345950401748
+    }
+  },
+  "verdict": "The model trained only on ARK, SB, and SR predicts unseen MixColumns code with r=0.005 and R2=-1.499 (RMSE: 9.73 mV). Zero-shot transfer to dense Galois field arithmetic without observing xtime operations during calibration highlights that instruction diversity is essential for unseen code generalisation."
+}

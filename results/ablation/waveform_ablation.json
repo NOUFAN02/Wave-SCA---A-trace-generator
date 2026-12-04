@@ -1,0 +1,99 @@
+{
+  "rows": [
+    {
+      "name": "A  wrong build (gcc 12 -O2), final model settings",
+      "note": "timing from its own round period",
+      "elf": "tiny_aes_m0_O2.elf",
+      "cycles_per_round": 839.0,
+      "spc": 19.794994040524433,
+      "grouping": "mnemonic",
+      "context": true,
+      "lag_hi": 150,
+      "step": 4,
+      "alpha": 0.1,
+      "n_params": 739,
+      "heldout_r2_round1": -0.25245180960915103,
+      "rounds2_10_r": 0.213189270736029,
+      "rounds2_10_r2": 0.03737387265851647
+    },
+    {
+      "name": "B0 correct build, instruction-CLASS pulses, short (64 lags)",
+      "note": "evaluate_timing_waveform.py",
+      "heldout_r2_round1": 0.24832619055220306,
+      "rounds2_10_r": 0.4579516306618785,
+      "rounds2_10_r2": 0.20767888526651385
+    },
+    {
+      "name": "B  correct build, mnemonic pulses, short (56), no context",
+      "note": "",
+      "elf": "tiny_aes_m0_device.elf",
+      "cycles_per_round": 1063.0,
+      "spc": 15.623706491063029,
+      "grouping": "mnemonic",
+      "context": false,
+      "lag_hi": 56,
+      "step": 2,
+      "alpha": 0.01,
+      "n_params": 375,
+      "heldout_r2_round1": 0.23332229455272957,
+      "rounds2_10_r": 0.4641478518233848,
+      "rounds2_10_r2": 0.21304256376859765
+    },
+    {
+      "name": "C  + long smooth pulses (150)",
+      "note": "",
+      "elf": "tiny_aes_m0_device.elf",
+      "cycles_per_round": 1063.0,
+      "spc": 15.623706491063029,
+      "grouping": "mnemonic",
+      "context": false,
+      "lag_hi": 150,
+      "step": 4,
+      "alpha": 0.1,
+      "n_params": 452,
+      "heldout_r2_round1": 0.3950726733205704,
+      "rounds2_10_r": 0.6272786589351134,
+      "rounds2_10_r2": 0.3837991966180365
+    },
+    {
+      "name": "D  + pipeline context (= final model)",
+      "note": "",
+      "elf": "tiny_aes_m0_device.elf",
+      "cycles_per_round": 1063.0,
+      "spc": 15.623706491063029,
+      "grouping": "mnemonic",
+      "context": true,
+      "lag_hi": 150,
+      "step": 4,
+      "alpha": 0.1,
+      "n_params": 862,
+      "heldout_r2_round1": 0.518183518344304,
+      "rounds2_10_r": 0.7911227390546264,
+      "rounds2_10_r2": 0.6108570400929414
+    },
+    {
+      "name": "E  final model + CPA-landmark stall corrections",
+      "note": "deltas {'b_bl_bx': -1, 'push_pop': 2, 'muls': 2}",
+      "elf": "tiny_aes_m0_device.elf",
+      "cycles_per_round": 1065.0,
+      "spc": 15.5943661971831,
+      "grouping": "mnemonic",
+      "context": true,
+      "lag_hi": 150,
+      "step": 4,
+      "alpha": 0.1,
+      "n_params": 862,
+      "heldout_r2_round1": 0.41005223033515636,
+      "rounds2_10_r": 0.5686021032921471,
+      "rounds2_10_r2": 0.3217399374336275
+    },
+    {
+      "name": "R  one value per instruction + one generic pulse (ABBY/ELMO-style)",
+      "note": "cycle_level_baseline.py",
+      "heldout_r2_round1": 0.41464357819300546,
+      "rounds2_10_r": 0.7132401904350888,
+      "rounds2_10_r2": 0.416699984406185
+    }
+  ],
+  "seconds": 47.47781205177307
+}

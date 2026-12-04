@@ -1,0 +1,17 @@
+# Core numerical / ML stack
+numpy>=2.3
+scipy>=1.16
+matplotlib>=3.10
+scikit-learn>=1.7
+
+# Emulation & disassembly (ARMv6-M / Cortex-M0)
+unicorn>=2.1
+capstone>=5.0
+keystone-engine>=0.9
+
+# Interactive dashboard
+streamlit>=1.50
+plotly>=6.3
+
+# Presentation export (optional: scripts/reporting/generate_slides.py)
+python-pptx>=0.6

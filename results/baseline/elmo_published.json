@@ -1,0 +1,127 @@
+{
+  "description": "ELMO published STM32F0 coefficients (unchanged); fitted only: generic pulse shapes and scales for shared and leakage parts",
+  "shared": {
+    "round1_heldout_r2": 0.13411991300938308,
+    "rounds": [
+      {
+        "round": 1,
+        "r": 0.36423976670351643,
+        "r2": 0.12921430563617953
+      },
+      {
+        "round": 2,
+        "r": 0.4065832118636124,
+        "r2": 0.16340755071698054
+      },
+      {
+        "round": 3,
+        "r": 0.40807886893057316,
+        "r2": 0.16462047876932373
+      },
+      {
+        "round": 4,
+        "r": 0.4069442604491156,
+        "r2": 0.1638715019634831
+      },
+      {
+        "round": 5,
+        "r": 0.4059217520357923,
+        "r2": 0.16310514500752749
+      },
+      {
+        "round": 6,
+        "r": 0.4034747270351354,
+        "r2": 0.16120112405012244
+      },
+      {
+        "round": 7,
+        "r": 0.4034615836494399,
+        "r2": 0.16105921508864418
+      },
+      {
+        "round": 8,
+        "r": 0.40225571364238993,
+        "r2": 0.16034111339161095
+      },
+      {
+        "round": 9,
+        "r": 0.3967507991907255,
+        "r2": 0.15621134968848505
+      },
+      {
+        "round": 10,
+        "r": 0.2914623398343723,
+        "r2": 0.06776053815756267
+      }
+    ],
+    "rounds2_10_mean": {
+      "r": 0.39165925073679514,
+      "r2": 0.15128644631486005
+    }
+  },
+  "leakage": {
+    "heldout_variance_explained": 0.007396224505388349,
+    "heldout_best_sample": 0.1232743879070245,
+    "ops": {
+      "ARK0": {
+        "summary": {
+          "real_mean_peak": 0.3425250928204165,
+          "syn_mean_peak": 0.14048395693363624,
+          "curve_similarity": 0.0525155289672281,
+          "median_peak_offset": 11.5
+        }
+      },
+      "SB": {
+        "summary": {
+          "real_mean_peak": 0.40824820522715505,
+          "syn_mean_peak": 0.1660870310122694,
+          "curve_similarity": 0.1365831863224682,
+          "median_peak_offset": 2209.5
+        }
+      },
+      "MC": {
+        "summary": {
+          "real_mean_peak": 0.41683631511943986,
+          "syn_mean_peak": 0.13868403516194983,
+          "curve_similarity": 0.05053006658428682,
+          "median_peak_offset": 2322.5
+        }
+      },
+      "ARK1": {
+        "summary": {
+          "real_mean_peak": 0.1770572914972914,
+          "syn_mean_peak": 0.12865199798931734,
+          "curve_similarity": 0.019102040782147476,
+          "median_peak_offset": 4315.5
+        }
+      }
+    },
+    "leave_mixcolumns_out": {
+      "MC": {
+        "summary": {
+          "real_mean_peak": 0.41683631511943986,
+          "syn_mean_peak": 0.15097677678270366,
+          "curve_similarity": 0.06559236457505402,
+          "median_peak_offset": 5.0
+        }
+      },
+      "SB": {
+        "summary": {
+          "real_mean_peak": 0.40824820522715505,
+          "syn_mean_peak": 0.18696915414598544,
+          "curve_similarity": 0.1657411307098959,
+          "median_peak_offset": 2378.0
+        }
+      }
+    }
+  },
+  "instruction_types": {
+    "ALU": 2218,
+    "shift": 299,
+    "store": 830,
+    "load": 1772,
+    "mul": 144,
+    "not_profiled": 957
+  },
+  "seconds": 2044.901004076004
+}

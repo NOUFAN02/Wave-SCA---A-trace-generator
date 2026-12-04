@@ -1,0 +1,95 @@
+{
+  "framework_status": "Real-firmware pipeline (components A-G)",
+  "firmware_analysis": {
+    "source_path": "E:\\PG\\Model\\SCA project\\target_firmware\\tiny-AES-c\\aes.c",
+    "identified_functions": [
+      "XorWithIv",
+      "AES_ECB_decrypt",
+      "AES_CTR_xcrypt_buffer",
+      "MixColumns",
+      "AddRoundKey",
+      "InvShiftRows",
+      "InvMixColumns",
+      "ShiftRows",
+      "InvSubBytes",
+      "AES_CBC_encrypt_buffer",
+      "AES_init_ctx_iv",
+      "SubBytes",
+      "AES_ctx_set_iv",
+      "InvCipher",
+      "KeyExpansion",
+      "AES_CBC_decrypt_buffer",
+      "AES_ECB_encrypt",
+      "AES_init_ctx",
+      "Cipher"
+    ],
+    "contains_sbox_table": true,
+    "detected_implementation": "tiny-AES-c (byte-oriented AES-128/192/256)"
+  },
+  "firmware": "tiny_aes_m0_O2.elf",
+  "execution_summary": {
+    "traced_instructions": 5834,
+    "traced_cycles": 8306,
+    "samples_per_cycle": 21.25,
+    "first_sbox_sample": 2286,
+    "max_sbox_timing_error_samples": 1.25
+  },
+  "fit": {
+    "n_train_traces": 1000,
+    "n_test_traces": 500,
+    "ridge_alpha": 0.01,
+    "holdout_block_samples": 500,
+    "train_pool": [
+      0,
+      6000
+    ],
+    "test_pool": [
+      6000,
+      10000
+    ]
+  },
+  "evaluation": {
+    "verified_window": [
+      2150,
+      6300
+    ],
+    "instruction_model_mean_waveform": {
+      "r2_heldout_samples": 0.9369444040031099,
+      "pearson_heldout_samples": 0.9682735661266728,
+      "r2_full_window": 0.9454134029067975
+    },
+    "full_synthetic_trace_vs_measured": {
+      "mean_per_trace_pearson_heldout": 0.9642942862505204,
+      "mean_per_trace_r2_heldout": 0.9289042717841778,
+      "reference_measured_mean_pearson": 0.9957573299783813
+    },
+    "data_model_leakage": {
+      "max_rho_heldout_samples": 0.4344433326344669,
+      "p99_rho_heldout_samples": 0.3830054975848058,
+      "rho_at_measured_sbox_peaks": {
+        "0": 0.4265655288673092,
+        "1": 0.3008955632246817,
+        "2": 0.41364251498380006,
+        "3": 0.35518706656683335,
+        "4": 0.3968727075590083,
+        "5": 0.4058732918717935,
+        "6": 0.3787430819706789,
+        "7": 0.39347932825229504,
+        "8": 0.35409700380486725,
+        "9": 0.29293332951918416,
+        "10": 0.4017394725738819,
+        "11": 0.3809198576165499,
+        "12": 0.366412052886894,
+        "13": 0.3724379450455317,
+        "14": 0.4223546451709183,
+        "15": 0.4151787370327113
+      },
+      "median_rho_at_sbox_peaks": 0.38719959293442247
+    },
+    "outside_verified_window": {
+      "note": "Device AddRoundKey/MixColumns timing differs from this -O2 build; not fitted.",
+      "r2_mean_waveform": -2.1631028578351166,
+      "max_rho": 0.4000289830169724
+    }
+  }
+}

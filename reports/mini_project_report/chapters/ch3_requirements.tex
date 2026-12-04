@@ -1,0 +1,81 @@
+\chapter{System Analysis and Requirements}
+
+\section{Problem Analysis and System Model}
+The system takes as input a firmware binary (an ELF compiled for the ARM Cortex-M0), a plaintext,
+and the secret key, and produces as output a synthetic power trace. Formally, the trace at sample
+$t$ is modelled as the sum of three components,
+\begin{equation}
+v(t) \;=\; s(t) \;+\; d(t) \;+\; n(t),
+\label{eq:model}
+\end{equation}
+where $s(t)$ is the \emph{shared} waveform common to all plaintexts, $d(t)$ is the
+\emph{data-dependent} leakage that varies with the plaintext and key, and $n(t)$ is device
+\emph{noise}. The timing of the trace is data-independent: every executed instruction $e$ is
+placed at a fixed sample position $p_e$ determined by the device clock. The three model
+components are learned once from measured traces and are then reused for any firmware.
+
+This decomposition reflects the physics: the clock and the fixed instruction sequence produce a
+repeatable baseline waveform, the processed data modulates it slightly (the exploitable leakage),
+and electrical noise is superimposed. The analysis problem is therefore (i)~to recover the timing
+from emulation, (ii)~to learn each component by regression against measured data, and (iii)~to
+validate that the synthesised $v(t)$ matches reality.
+
+\section{Functional Requirements}
+\begin{itemize}[leftmargin=1.4em]
+\item \textbf{FR1 --- Emulation:} execute an arbitrary Cortex-M0 firmware and record, for every
+instruction, its mnemonic, start cycle, register transitions, and memory accesses.
+\item \textbf{FR2 --- Timing:} map emulator cycles to oscilloscope samples via a calibrated
+samples-per-cycle constant and align the trace to a known reference point.
+\item \textbf{FR3 --- Waveform synthesis:} generate the shared waveform, the data-dependent
+leakage, and noise, and sum them into a complete ten-round trace.
+\item \textbf{FR4 --- Leakage localisation:} compute and display, for each key byte, where on the
+trace it leaks and how strongly.
+\item \textbf{FR5 --- Key recovery:} run CPA (and profiled attacks) on synthetic traces and
+report the recovered key and guessing entropy.
+\item \textbf{FR6 --- Interactive demonstration:} allow a user to select a firmware, generate its
+trace, view the leakage, and run the attack through a graphical dashboard.
+\end{itemize}
+
+\section{Non-Functional Requirements}
+\begin{itemize}[leftmargin=1.4em]
+\item \textbf{Accuracy:} synthetic traces should reproduce unseen measured rounds with high
+$R^2$ and match measured CPA leakage within a few percent.
+\item \textbf{Reusability:} the calibrated model must apply to new firmware on the same device
+without re-training.
+\item \textbf{Reproducibility:} all results must be regenerable from scripts and cached
+intermediate data.
+\item \textbf{Performance:} trace synthesis and attack must be fast enough to drive an
+interactive demonstration (sub-second plotting via precomputation).
+\item \textbf{Honesty of reporting:} predicted (unvalidated) results must be clearly
+distinguished from validated ones.
+\end{itemize}
+
+\section{Hardware and Software Requirements}
+\begin{table}[H]
+\centering
+\caption{Hardware and software environment.}
+\label{tab:env}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{p{4.2cm} p{8.5cm}}
+\toprule
+\textbf{Component} & \textbf{Specification}\\
+\midrule
+Development machine & Standard x86-64 PC, Windows 11, 16\,GB RAM (no GPU required)\\
+Target architecture & ARM Cortex-M0 (ARMv6-M, Thumb instruction set)\\
+Emulator & Unicorn Engine (ARMv6-M) with Capstone disassembler\\
+Firmware toolchain & \texttt{arm-none-eabi-gcc} (test builds); device build identified as gcc~7.2.1~\texttt{-Os}\\
+Language / libraries & Python~3.13, NumPy, SciPy, Matplotlib, Plotly\\
+Dashboard & Streamlit\\
+Target software & tiny-AES-c (AES-128)\\
+Report / figures & LaTeX, Matplotlib\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Feasibility Analysis}
+The project is \emph{technically feasible}: cycle-accurate ARMv6-M emulation, linear regression,
+and CPA are all well-established and implementable in Python on a standard PC without specialised
+hardware. It is \emph{economically feasible}, as it relies entirely on open-source tools and a
+pre-existing measured trace dataset, requiring no measurement bench of its own. It is
+\emph{operationally feasible}, as the computational cost (model fitting and attack) is modest and
+the interactive demonstration runs on a laptop.

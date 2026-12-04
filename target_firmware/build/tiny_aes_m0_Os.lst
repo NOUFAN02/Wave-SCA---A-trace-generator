@@ -1,0 +1,263 @@
+
+E:\PG\Model\SCA project\target_firmware\build\tiny_aes_m0_Os.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <AddRoundKey>:
+   0:	b5f7      	push	{r0, r1, r2, r4, r5, r6, r7, lr}
+   2:	000f      	movs	r7, r1
+   4:	1d13      	adds	r3, r2, #4
+   6:	0100      	lsls	r0, r0, #4
+   8:	3710      	adds	r7, #16
+   a:	9300      	str	r3, [sp, #0]
+   c:	000b      	movs	r3, r1
+   e:	9d00      	ldr	r5, [sp, #0]
+  10:	1884      	adds	r4, r0, r2
+  12:	182d      	adds	r5, r5, r0
+  14:	9501      	str	r5, [sp, #4]
+  16:	781d      	ldrb	r5, [r3, #0]
+  18:	002e      	movs	r6, r5
+  1a:	7825      	ldrb	r5, [r4, #0]
+  1c:	3401      	adds	r4, #1
+  1e:	406e      	eors	r6, r5
+  20:	9d01      	ldr	r5, [sp, #4]
+  22:	701e      	strb	r6, [r3, #0]
+  24:	3301      	adds	r3, #1
+  26:	42ac      	cmp	r4, r5
+  28:	d1f5      	bne.n	16 <AddRoundKey+0x16>
+  2a:	3104      	adds	r1, #4
+  2c:	3004      	adds	r0, #4
+  2e:	42b9      	cmp	r1, r7
+  30:	d1ec      	bne.n	c <AddRoundKey+0xc>
+  32:	bdf7      	pop	{r0, r1, r2, r4, r5, r6, r7, pc}
+
+00000034 <xtime>:
+  34:	09c2      	lsrs	r2, r0, #7
+  36:	0003      	movs	r3, r0
+  38:	201b      	movs	r0, #27
+  3a:	4350      	muls	r0, r2
+  3c:	005b      	lsls	r3, r3, #1
+  3e:	4058      	eors	r0, r3
+  40:	b2c0      	uxtb	r0, r0
+  42:	4770      	bx	lr
+
+00000044 <AES_init_ctx>:
+  44:	b5f7      	push	{r0, r1, r2, r4, r5, r6, r7, lr}
+  46:	000a      	movs	r2, r1
+  48:	0003      	movs	r3, r0
+  4a:	3210      	adds	r2, #16
+  4c:	780c      	ldrb	r4, [r1, #0]
+  4e:	701c      	strb	r4, [r3, #0]
+  50:	784c      	ldrb	r4, [r1, #1]
+  52:	705c      	strb	r4, [r3, #1]
+  54:	788c      	ldrb	r4, [r1, #2]
+  56:	709c      	strb	r4, [r3, #2]
+  58:	78cc      	ldrb	r4, [r1, #3]
+  5a:	3104      	adds	r1, #4
+  5c:	70dc      	strb	r4, [r3, #3]
+  5e:	3304      	adds	r3, #4
+  60:	4291      	cmp	r1, r2
+  62:	d1f3      	bne.n	4c <AES_init_ctx+0x8>
+  64:	4b12      	ldr	r3, [pc, #72]	@ (b0 <AES_init_ctx+0x6c>)
+  66:	2204      	movs	r2, #4
+  68:	469c      	mov	ip, r3
+  6a:	4e12      	ldr	r6, [pc, #72]	@ (b4 <AES_init_ctx+0x70>)
+  6c:	2703      	movs	r7, #3
+  6e:	7b03      	ldrb	r3, [r0, #12]
+  70:	7b45      	ldrb	r5, [r0, #13]
+  72:	7b84      	ldrb	r4, [r0, #14]
+  74:	7bc1      	ldrb	r1, [r0, #15]
+  76:	423a      	tst	r2, r7
+  78:	d109      	bne.n	8e <AES_init_ctx+0x4a>
+  7a:	4667      	mov	r7, ip
+  7c:	5d75      	ldrb	r5, [r6, r5]
+  7e:	9501      	str	r5, [sp, #4]
+  80:	5d35      	ldrb	r5, [r6, r4]
+  82:	5c74      	ldrb	r4, [r6, r1]
+  84:	5cf1      	ldrb	r1, [r6, r3]
+  86:	0893      	lsrs	r3, r2, #2
+  88:	5cfb      	ldrb	r3, [r7, r3]
+  8a:	9f01      	ldr	r7, [sp, #4]
+  8c:	407b      	eors	r3, r7
+  8e:	7807      	ldrb	r7, [r0, #0]
+  90:	3201      	adds	r2, #1
+  92:	407b      	eors	r3, r7
+  94:	7403      	strb	r3, [r0, #16]
+  96:	7843      	ldrb	r3, [r0, #1]
+  98:	405d      	eors	r5, r3
+  9a:	7883      	ldrb	r3, [r0, #2]
+  9c:	7445      	strb	r5, [r0, #17]
+  9e:	405c      	eors	r4, r3
+  a0:	78c3      	ldrb	r3, [r0, #3]
+  a2:	7484      	strb	r4, [r0, #18]
+  a4:	4059      	eors	r1, r3
+  a6:	74c1      	strb	r1, [r0, #19]
+  a8:	3004      	adds	r0, #4
+  aa:	2a2c      	cmp	r2, #44	@ 0x2c
+  ac:	d1de      	bne.n	6c <AES_init_ctx+0x28>
+  ae:	bdf7      	pop	{r0, r1, r2, r4, r5, r6, r7, pc}
+  b0:	000001de 	.word	0x000001de
+  b4:	000001e9 	.word	0x000001e9
+
+000000b8 <AES_ECB_encrypt>:
+  b8:	b5f0      	push	{r4, r5, r6, r7, lr}
+  ba:	b089      	sub	sp, #36	@ 0x24
+  bc:	0002      	movs	r2, r0
+  be:	9005      	str	r0, [sp, #20]
+  c0:	2000      	movs	r0, #0
+  c2:	000c      	movs	r4, r1
+  c4:	2601      	movs	r6, #1
+  c6:	f7ff ff9b 	bl	0 <AddRoundKey>
+  ca:	0025      	movs	r5, r4
+  cc:	0023      	movs	r3, r4
+  ce:	4f38      	ldr	r7, [pc, #224]	@ (1b0 <AES_ECB_encrypt+0xf8>)
+  d0:	1d20      	adds	r0, r4, #4
+  d2:	0019      	movs	r1, r3
+  d4:	001a      	movs	r2, r3
+  d6:	3110      	adds	r1, #16
+  d8:	9101      	str	r1, [sp, #4]
+  da:	7811      	ldrb	r1, [r2, #0]
+  dc:	5c79      	ldrb	r1, [r7, r1]
+  de:	7011      	strb	r1, [r2, #0]
+  e0:	9901      	ldr	r1, [sp, #4]
+  e2:	3204      	adds	r2, #4
+  e4:	4291      	cmp	r1, r2
+  e6:	d1f8      	bne.n	da <AES_ECB_encrypt+0x22>
+  e8:	3301      	adds	r3, #1
+  ea:	4298      	cmp	r0, r3
+  ec:	d1f1      	bne.n	d2 <AES_ECB_encrypt+0x1a>
+  ee:	7962      	ldrb	r2, [r4, #5]
+  f0:	7863      	ldrb	r3, [r4, #1]
+  f2:	7062      	strb	r2, [r4, #1]
+  f4:	7a62      	ldrb	r2, [r4, #9]
+  f6:	7162      	strb	r2, [r4, #5]
+  f8:	7b62      	ldrb	r2, [r4, #13]
+  fa:	7363      	strb	r3, [r4, #13]
+  fc:	7262      	strb	r2, [r4, #9]
+  fe:	7aa2      	ldrb	r2, [r4, #10]
+ 100:	78a3      	ldrb	r3, [r4, #2]
+ 102:	70a2      	strb	r2, [r4, #2]
+ 104:	7ba2      	ldrb	r2, [r4, #14]
+ 106:	72a3      	strb	r3, [r4, #10]
+ 108:	79a3      	ldrb	r3, [r4, #6]
+ 10a:	71a2      	strb	r2, [r4, #6]
+ 10c:	7be2      	ldrb	r2, [r4, #15]
+ 10e:	73a3      	strb	r3, [r4, #14]
+ 110:	78e3      	ldrb	r3, [r4, #3]
+ 112:	70e2      	strb	r2, [r4, #3]
+ 114:	7ae2      	ldrb	r2, [r4, #11]
+ 116:	73e2      	strb	r2, [r4, #15]
+ 118:	79e2      	ldrb	r2, [r4, #7]
+ 11a:	71e3      	strb	r3, [r4, #7]
+ 11c:	72e2      	strb	r2, [r4, #11]
+ 11e:	2e0a      	cmp	r6, #10
+ 120:	d03e      	beq.n	1a0 <AES_ECB_encrypt+0xe8>
+ 122:	0023      	movs	r3, r4
+ 124:	3310      	adds	r3, #16
+ 126:	9307      	str	r3, [sp, #28]
+ 128:	782b      	ldrb	r3, [r5, #0]
+ 12a:	786f      	ldrb	r7, [r5, #1]
+ 12c:	0018      	movs	r0, r3
+ 12e:	9302      	str	r3, [sp, #8]
+ 130:	78ab      	ldrb	r3, [r5, #2]
+ 132:	4078      	eors	r0, r7
+ 134:	9303      	str	r3, [sp, #12]
+ 136:	78eb      	ldrb	r3, [r5, #3]
+ 138:	9304      	str	r3, [sp, #16]
+ 13a:	9a04      	ldr	r2, [sp, #16]
+ 13c:	9b03      	ldr	r3, [sp, #12]
+ 13e:	4053      	eors	r3, r2
+ 140:	9306      	str	r3, [sp, #24]
+ 142:	4043      	eors	r3, r0
+ 144:	9301      	str	r3, [sp, #4]
+ 146:	f7ff ff75 	bl	34 <xtime>
+ 14a:	9b02      	ldr	r3, [sp, #8]
+ 14c:	4058      	eors	r0, r3
+ 14e:	9b01      	ldr	r3, [sp, #4]
+ 150:	4058      	eors	r0, r3
+ 152:	7028      	strb	r0, [r5, #0]
+ 154:	9803      	ldr	r0, [sp, #12]
+ 156:	4078      	eors	r0, r7
+ 158:	f7ff ff6c 	bl	34 <xtime>
+ 15c:	9b01      	ldr	r3, [sp, #4]
+ 15e:	4047      	eors	r7, r0
+ 160:	405f      	eors	r7, r3
+ 162:	706f      	strb	r7, [r5, #1]
+ 164:	9806      	ldr	r0, [sp, #24]
+ 166:	f7ff ff65 	bl	34 <xtime>
+ 16a:	9b03      	ldr	r3, [sp, #12]
+ 16c:	4058      	eors	r0, r3
+ 16e:	9b01      	ldr	r3, [sp, #4]
+ 170:	4058      	eors	r0, r3
+ 172:	70a8      	strb	r0, [r5, #2]
+ 174:	9b04      	ldr	r3, [sp, #16]
+ 176:	9802      	ldr	r0, [sp, #8]
+ 178:	4058      	eors	r0, r3
+ 17a:	f7ff ff5b 	bl	34 <xtime>
+ 17e:	9b04      	ldr	r3, [sp, #16]
+ 180:	4058      	eors	r0, r3
+ 182:	9b01      	ldr	r3, [sp, #4]
+ 184:	4058      	eors	r0, r3
+ 186:	9b07      	ldr	r3, [sp, #28]
+ 188:	70e8      	strb	r0, [r5, #3]
+ 18a:	3504      	adds	r5, #4
+ 18c:	42ab      	cmp	r3, r5
+ 18e:	d1cb      	bne.n	128 <AES_ECB_encrypt+0x70>
+ 190:	0030      	movs	r0, r6
+ 192:	0021      	movs	r1, r4
+ 194:	9a05      	ldr	r2, [sp, #20]
+ 196:	3601      	adds	r6, #1
+ 198:	f7ff ff32 	bl	0 <AddRoundKey>
+ 19c:	b2f6      	uxtb	r6, r6
+ 19e:	e794      	b.n	ca <AES_ECB_encrypt+0x12>
+ 1a0:	0021      	movs	r1, r4
+ 1a2:	0030      	movs	r0, r6
+ 1a4:	9a05      	ldr	r2, [sp, #20]
+ 1a6:	f7ff ff2b 	bl	0 <AddRoundKey>
+ 1aa:	b009      	add	sp, #36	@ 0x24
+ 1ac:	bdf0      	pop	{r4, r5, r6, r7, pc}
+ 1ae:	46c0      	nop			@ (mov r8, r8)
+ 1b0:	000001e9 	.word	0x000001e9
+
+000001b4 <sca_set_key>:
+ 1b4:	b510      	push	{r4, lr}
+ 1b6:	4902      	ldr	r1, [pc, #8]	@ (1c0 <sca_set_key+0xc>)
+ 1b8:	4802      	ldr	r0, [pc, #8]	@ (1c4 <sca_set_key+0x10>)
+ 1ba:	f7ff ff43 	bl	44 <AES_init_ctx>
+ 1be:	bd10      	pop	{r4, pc}
+ 1c0:	20000010 	.word	0x20000010
+ 1c4:	20000020 	.word	0x20000020
+
+000001c8 <sca_encrypt>:
+ 1c8:	b510      	push	{r4, lr}
+ 1ca:	4902      	ldr	r1, [pc, #8]	@ (1d4 <sca_encrypt+0xc>)
+ 1cc:	4802      	ldr	r0, [pc, #8]	@ (1d8 <sca_encrypt+0x10>)
+ 1ce:	f7ff ff73 	bl	b8 <AES_ECB_encrypt>
+ 1d2:	bd10      	pop	{r4, pc}
+ 1d4:	20000000 	.word	0x20000000
+ 1d8:	20000020 	.word	0x20000020
+
+000001dc <sca_halt>:
+ 1dc:	e7fe      	b.n	1dc <sca_halt>
+
+000001de <Rcon>:
+ 1de:	018d 0402 1008 4020 1b80                     ...... @..6
+
+000001e9 <sbox>:
+ 1e9:	7c63 7b77 6bf2 c56f 0130 2b67 d7fe 76ab     c|w{.ko.0.g+...v
+ 1f9:	82ca 7dc9 59fa f047 d4ad afa2 a49c c072     ...}.YG.......r.
+ 209:	fdb7 2693 3f36 ccf7 a534 f1e5 d871 1531     ...&6?..4...q.1.
+ 219:	c704 c323 9618 9a05 1207 e280 27eb 75b2     ..#..........'.u
+ 229:	8309 1a2c 6e1b a05a 3b52 b3d6 e329 842f     ..,..nZ.R;..)./.
+ 239:	d153 ed00 fc20 5bb1 cb6a 39be 4c4a cf58     S... ..[j..9JLX.
+ 249:	efd0 fbaa 4d43 8533 f945 7f02 3c50 a89f     ....CM3.E...P<..
+ 259:	a351 8f40 9d92 f538 b6bc 21da ff10 d2f3     Q.@...8....!....
+ 269:	0ccd ec13 975f 1744 a7c4 3d7e 5d64 7319     ...._.D...~=d].s
+ 279:	8160 dc4f 2a22 8890 ee46 14b8 5ede db0b     `.O."*..F....^..
+ 289:	32e0 0a3a 0649 5c24 d3c2 62ac 9591 79e4     .2:.I.$\...b...y
+ 299:	c8e7 6d37 d58d a94e 566c eaf4 7a65 08ae     ..7m..N.lV..ez..
+ 2a9:	78ba 2e25 a61c c6b4 dde8 1f74 bd4b 8a8b     .x%.......t.K...
+ 2b9:	3e70 66b5 0348 0ef6 3561 b957 c186 9e1d     p>.fH...a5W.....
+ 2c9:	f8e1 1198 d969 948e 1e9b e987 55ce df28     ....i........U(.
+ 2d9:	a18c 0d89 e6bf 6842 9941 0f2d 54b0 16bb     ......BhA.-..T..

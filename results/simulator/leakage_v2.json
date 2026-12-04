@@ -1,0 +1,845 @@
+{
+  "alpha": 0.01,
+  "validation_variance_explained": 0.03568404040354212,
+  "heldout_variance_explained": 0.03559624726482913,
+  "heldout_best_sample": 0.3402809507475387,
+  "n_kernels": 32,
+  "full_model": {
+    "ARK0": {
+      "summary": {
+        "real_mean_peak": 0.3425250928204165,
+        "syn_mean_peak": 0.29914577254496644,
+        "curve_similarity": 0.18811609486897957,
+        "median_peak_offset": 7.5
+      },
+      "bytes": [
+        {
+          "byte": 0,
+          "real_peak": 0.22175797125275196,
+          "syn_peak": 0.22400580179803892,
+          "real_sample": 2151,
+          "syn_sample": 2151,
+          "curve_r": 0.07483410635830796
+        },
+        {
+          "byte": 1,
+          "real_peak": 0.14468007666092123,
+          "syn_peak": 0.19743634986457628,
+          "real_sample": 3224,
+          "syn_sample": 3216,
+          "curve_r": 0.06586235163413152
+        },
+        {
+          "byte": 2,
+          "real_peak": 0.2502898168308545,
+          "syn_peak": 0.17203068881620517,
+          "real_sample": 4276,
+          "syn_sample": 4277,
+          "curve_r": 0.09296571457837105
+        },
+        {
+          "byte": 3,
+          "real_peak": 0.24633169690308265,
+          "syn_peak": 0.18723781367065478,
+          "real_sample": 5339,
+          "syn_sample": 5340,
+          "curve_r": 0.061411303921847044
+        },
+        {
+          "byte": 4,
+          "real_peak": 0.18771714471683007,
+          "syn_peak": 0.16871135844965066,
+          "real_sample": 2478,
+          "syn_sample": 2385,
+          "curve_r": 0.04830560372610437
+        },
+        {
+          "byte": 5,
+          "real_peak": 0.17843121921386407,
+          "syn_peak": 0.20186456794888522,
+          "real_sample": 3516,
+          "syn_sample": 3448,
+          "curve_r": 0.06384273368838424
+        },
+        {
+          "byte": 6,
+          "real_peak": 0.17642287659726041,
+          "syn_peak": 0.18336553182908027,
+          "real_sample": 3543,
+          "syn_sample": 4510,
+          "curve_r": 0.06753864567553142
+        },
+        {
+          "byte": 7,
+          "real_peak": 0.2653660688849177,
+          "syn_peak": 0.21901889577874664,
+          "real_sample": 153,
+          "syn_sample": 5572,
+          "curve_r": 0.11865111443513597
+        },
+        {
+          "byte": 8,
+          "real_peak": 0.47172480167631653,
+          "syn_peak": 0.4222504067795199,
+          "real_sample": 370,
+          "syn_sample": 379,
+          "curve_r": 0.31805350534642024
+        },
+        {
+          "byte": 9,
+          "real_peak": 0.5456553410970935,
+          "syn_peak": 0.3973355500470026,
+          "real_sample": 558,
+          "syn_sample": 558,
+          "curve_r": 0.3187929471250243
+        },
+        {
+          "byte": 10,
+          "real_peak": 0.4626020534036176,
+          "syn_peak": 0.3796447870220367,
+          "real_sample": 754,
+          "syn_sample": 743,
+          "curve_r": 0.29466299854077177
+        },
+        {
+          "byte": 11,
+          "real_peak": 0.4378417730869985,
+          "syn_peak": 0.3928729301926054,
+          "real_sample": 934,
+          "syn_sample": 933,
+          "curve_r": 0.27539389019544
+        },
+        {
+          "byte": 12,
+          "real_peak": 0.5371560768202338,
+          "syn_peak": 0.4076314417669722,
+          "real_sample": 1199,
+          "syn_sample": 1206,
+          "curve_r": 0.3375447464317299
+        },
+        {
+          "byte": 13,
+          "real_peak": 0.4582730804003767,
+          "syn_peak": 0.46028397090230205,
+          "real_sample": 1386,
+          "syn_sample": 1395,
+          "curve_r": 0.3074141995447005
+        },
+        {
+          "byte": 14,
+          "real_peak": 0.4601964721804444,
+          "syn_peak": 0.3905210702075908,
+          "real_sample": 1582,
+          "syn_sample": 1582,
+          "curve_r": 0.2966695195274873
+        },
+        {
+          "byte": 15,
+          "real_peak": 0.4359550154011,
+          "syn_peak": 0.3821211956455954,
+          "real_sample": 1769,
+          "syn_sample": 1770,
+          "curve_r": 0.2679141371742853
+        }
+      ]
+    },
+    "SB": {
+      "summary": {
+        "real_mean_peak": 0.40824820522715505,
+        "syn_mean_peak": 0.3926829637935675,
+        "curve_similarity": 0.4274837318878519,
+        "median_peak_offset": 1.0
+      },
+      "bytes": [
+        {
+          "byte": 0,
+          "real_peak": 0.43848570151031563,
+          "syn_peak": 0.39009775000807473,
+          "real_sample": 2286,
+          "syn_sample": 2284,
+          "curve_r": 0.40600778534862986
+        },
+        {
+          "byte": 1,
+          "real_peak": 0.34827308579535116,
+          "syn_peak": 0.44055758364930103,
+          "real_sample": 3385,
+          "syn_sample": 3348,
+          "curve_r": 0.3673278174017889
+        },
+        {
+          "byte": 2,
+          "real_peak": 0.40197694942036166,
+          "syn_peak": 0.36634275505141667,
+          "real_sample": 4440,
+          "syn_sample": 6667,
+          "curve_r": 0.45237499547253335
+        },
+        {
+          "byte": 3,
+          "real_peak": 0.4320062952872891,
+          "syn_peak": 0.39060811826356767,
+          "real_sample": 5473,
+          "syn_sample": 5472,
+          "curve_r": 0.5002424230864959
+        },
+        {
+          "byte": 4,
+          "real_peak": 0.4421751534942612,
+          "syn_peak": 0.3958640566793922,
+          "real_sample": 2518,
+          "syn_sample": 2519,
+          "curve_r": 0.37252828760950824
+        },
+        {
+          "byte": 5,
+          "real_peak": 0.36642014437181175,
+          "syn_peak": 0.3612576051891189,
+          "real_sample": 3580,
+          "syn_sample": 3581,
+          "curve_r": 0.39516157140644426
+        },
+        {
+          "byte": 6,
+          "real_peak": 0.4407555271685933,
+          "syn_peak": 0.40756134369795954,
+          "real_sample": 4644,
+          "syn_sample": 4644,
+          "curve_r": 0.43633077448105295
+        },
+        {
+          "byte": 7,
+          "real_peak": 0.42937227436426983,
+          "syn_peak": 0.41622302004248946,
+          "real_sample": 5706,
+          "syn_sample": 5706,
+          "curve_r": 0.5063164796997879
+        },
+        {
+          "byte": 8,
+          "real_peak": 0.40486004933595926,
+          "syn_peak": 0.412573864983526,
+          "real_sample": 2754,
+          "syn_sample": 2753,
+          "curve_r": 0.3763765908648364
+        },
+        {
+          "byte": 9,
+          "real_peak": 0.3900455674768882,
+          "syn_peak": 0.3808365644478747,
+          "real_sample": 6416,
+          "syn_sample": 6425,
+          "curve_r": 0.41518567616183977
+        },
+        {
+          "byte": 10,
+          "real_peak": 0.41341270781588363,
+          "syn_peak": 0.36721792223684985,
+          "real_sample": 4880,
+          "syn_sample": 4880,
+          "curve_r": 0.4460166710124534
+        },
+        {
+          "byte": 11,
+          "real_peak": 0.4158880274178917,
+          "syn_peak": 0.41406252825401163,
+          "real_sample": 6915,
+          "syn_sample": 5940,
+          "curve_r": 0.5307807969093686
+        },
+        {
+          "byte": 12,
+          "real_peak": 0.3829231269574946,
+          "syn_peak": 0.35643221079813187,
+          "real_sample": 3025,
+          "syn_sample": 2988,
+          "curve_r": 0.3684042107009631
+        },
+        {
+          "byte": 13,
+          "real_peak": 0.3902460906262912,
+          "syn_peak": 0.4095303092085557,
+          "real_sample": 4050,
+          "syn_sample": 4050,
+          "curve_r": 0.4008213231632238
+        },
+        {
+          "byte": 14,
+          "real_peak": 0.4247250732114853,
+          "syn_peak": 0.36380970611448477,
+          "real_sample": 5115,
+          "syn_sample": 5113,
+          "curve_r": 0.44118735721955604
+        },
+        {
+          "byte": 15,
+          "real_peak": 0.41040550938033377,
+          "syn_peak": 0.4099520820723249,
+          "real_sample": 6175,
+          "syn_sample": 6175,
+          "curve_r": 0.42467694966714825
+        }
+      ]
+    },
+    "MC": {
+      "summary": {
+        "real_mean_peak": 0.41683631511943986,
+        "syn_mean_peak": 0.41269256361727624,
+        "curve_similarity": 0.2522357169401985,
+        "median_peak_offset": 7.5
+      },
+      "bytes": [
+        {
+          "byte": 0,
+          "real_peak": 0.37178243480224293,
+          "syn_peak": 0.3844008185246936,
+          "real_sample": 7837,
+          "syn_sample": 7852,
+          "curve_r": 0.24606308687915787
+        },
+        {
+          "byte": 1,
+          "real_peak": 0.36416397335975204,
+          "syn_peak": 0.4455052217761728,
+          "real_sample": 8191,
+          "syn_sample": 8190,
+          "curve_r": 0.24196622880470295
+        },
+        {
+          "byte": 2,
+          "real_peak": 0.35851738514790965,
+          "syn_peak": 0.3976734031036452,
+          "real_sample": 8555,
+          "syn_sample": 8551,
+          "curve_r": 0.23198696329517582
+        },
+        {
+          "byte": 3,
+          "real_peak": 0.4875910223983089,
+          "syn_peak": 0.4282091596879028,
+          "real_sample": 8979,
+          "syn_sample": 8979,
+          "curve_r": 0.314980841205654
+        },
+        {
+          "byte": 4,
+          "real_peak": 0.37758155663179566,
+          "syn_peak": 0.42344711979239263,
+          "real_sample": 9790,
+          "syn_sample": 9800,
+          "curve_r": 0.20123107690004394
+        },
+        {
+          "byte": 5,
+          "real_peak": 0.41720112301446505,
+          "syn_peak": 0.4584885978360974,
+          "real_sample": 10143,
+          "syn_sample": 10142,
+          "curve_r": 0.28998679006319894
+        },
+        {
+          "byte": 6,
+          "real_peak": 0.38225079051737654,
+          "syn_peak": 0.4039027709181926,
+          "real_sample": 10504,
+          "syn_sample": 10502,
+          "curve_r": 0.2524541231127429
+        },
+        {
+          "byte": 7,
+          "real_peak": 0.522103389233742,
+          "syn_peak": 0.4553219847019615,
+          "real_sample": 10940,
+          "syn_sample": 10932,
+          "curve_r": 0.29306733330050233
+        },
+        {
+          "byte": 8,
+          "real_peak": 0.3985226333210462,
+          "syn_peak": 0.40074439076880997,
+          "real_sample": 11744,
+          "syn_sample": 11752,
+          "curve_r": 0.20270399278878318
+        },
+        {
+          "byte": 9,
+          "real_peak": 0.3839683611782259,
+          "syn_peak": 0.376662477723245,
+          "real_sample": 12103,
+          "syn_sample": 12096,
+          "curve_r": 0.2613630311403564
+        },
+        {
+          "byte": 10,
+          "real_peak": 0.4106020939881517,
+          "syn_peak": 0.39218119808067836,
+          "real_sample": 12457,
+          "syn_sample": 12457,
+          "curve_r": 0.26777569928005696
+        },
+        {
+          "byte": 11,
+          "real_peak": 0.491262177387341,
+          "syn_peak": 0.4136758045827901,
+          "real_sample": 12893,
+          "syn_sample": 12885,
+          "curve_r": 0.2897406394547564
+        },
+        {
+          "byte": 12,
+          "real_peak": 0.36834117101797537,
+          "syn_peak": 0.42742647167098125,
+          "real_sample": 13697,
+          "syn_sample": 13706,
+          "curve_r": 0.25413506870018987
+        },
+        {
+          "byte": 13,
+          "real_peak": 0.40267279678786033,
+          "syn_peak": 0.40234756801032445,
+          "real_sample": 14049,
+          "syn_sample": 14050,
+          "curve_r": 0.22729258403833533
+        },
+        {
+          "byte": 14,
+          "real_peak": 0.3672248387415044,
+          "syn_peak": 0.39507652786722747,
+          "real_sample": 14409,
+          "syn_sample": 14400,
+          "curve_r": 0.2495550050995833
+        },
+        {
+          "byte": 15,
+          "real_peak": 0.5655952943833399,
+          "syn_peak": 0.39801750283130455,
+          "real_sample": 14838,
+          "syn_sample": 14846,
+          "curve_r": 0.21146900697993545
+        }
+      ]
+    },
+    "ARK1": {
+      "summary": {
+        "real_mean_peak": 0.1770572914972914,
+        "syn_mean_peak": 0.17800606190772378,
+        "curve_similarity": 0.0775794974007026,
+        "median_peak_offset": 106.5
+      },
+      "bytes": [
+        {
+          "byte": 0,
+          "real_peak": 0.12690177521516435,
+          "syn_peak": 0.1324091275755326,
+          "real_sample": 5372,
+          "syn_sample": 11660,
+          "curve_r": 0.08289437955903238
+        },
+        {
+          "byte": 1,
+          "real_peak": 0.20413936831759114,
+          "syn_peak": 0.2388182658304605,
+          "real_sample": 8191,
+          "syn_sample": 8190,
+          "curve_r": 0.0928521226976998
+        },
+        {
+          "byte": 2,
+          "real_peak": 0.12946324072949186,
+          "syn_peak": 0.12885167636262465,
+          "real_sample": 2500,
+          "syn_sample": 6985,
+          "curve_r": 0.040407953228280724
+        },
+        {
+          "byte": 3,
+          "real_peak": 0.1166755023649769,
+          "syn_peak": 0.11072924406051554,
+          "real_sample": 969,
+          "syn_sample": 10581,
+          "curve_r": 0.027923876381178804
+        },
+        {
+          "byte": 4,
+          "real_peak": 0.28801249588543076,
+          "syn_peak": 0.32848059943239166,
+          "real_sample": 9791,
+          "syn_sample": 9799,
+          "curve_r": 0.1508391476301443
+        },
+        {
+          "byte": 5,
+          "real_peak": 0.30454764440025334,
+          "syn_peak": 0.35899776361732993,
+          "real_sample": 10142,
+          "syn_sample": 10142,
+          "curve_r": 0.20043585861736418
+        },
+        {
+          "byte": 6,
+          "real_peak": 0.21992413604436703,
+          "syn_peak": 0.185738310823055,
+          "real_sample": 10504,
+          "syn_sample": 10508,
+          "curve_r": 0.12348478997471014
+        },
+        {
+          "byte": 7,
+          "real_peak": 0.25256785590342723,
+          "syn_peak": 0.21663730571752057,
+          "real_sample": 10933,
+          "syn_sample": 10941,
+          "curve_r": 0.09612396600193837
+        },
+        {
+          "byte": 8,
+          "real_peak": 0.13040038707989837,
+          "syn_peak": 0.12105521472474887,
+          "real_sample": 11752,
+          "syn_sample": 11753,
+          "curve_r": 0.04840077214816895
+        },
+        {
+          "byte": 9,
+          "real_peak": 0.20574323682531526,
+          "syn_peak": 0.2212538041644591,
+          "real_sample": 12099,
+          "syn_sample": 12104,
+          "curve_r": 0.1160160479428018
+        },
+        {
+          "byte": 10,
+          "real_peak": 0.1527395789067555,
+          "syn_peak": 0.14870957230721754,
+          "real_sample": 12457,
+          "syn_sample": 12457,
+          "curve_r": 0.08416271621485683
+        },
+        {
+          "byte": 11,
+          "real_peak": 0.1303035352542397,
+          "syn_peak": 0.13068186196554177,
+          "real_sample": 4014,
+          "syn_sample": 4219,
+          "curve_r": 0.028341210445620785
+        },
+        {
+          "byte": 12,
+          "real_peak": 0.15141883920485846,
+          "syn_peak": 0.12636394884892388,
+          "real_sample": 9555,
+          "syn_sample": 4900,
+          "curve_r": 0.05136834354825677
+        },
+        {
+          "byte": 13,
+          "real_peak": 0.12895556696750834,
+          "syn_peak": 0.1363097766448246,
+          "real_sample": 10356,
+          "syn_sample": 6210,
+          "curve_r": 0.04396254986334473
+        },
+        {
+          "byte": 14,
+          "real_peak": 0.14854009801719614,
+          "syn_peak": 0.11836733883996393,
+          "real_sample": 14594,
+          "syn_sample": 880,
+          "curve_r": 0.019057747017648525
+        },
+        {
+          "byte": 15,
+          "real_peak": 0.14258340284018814,
+          "syn_peak": 0.14469317960847014,
+          "real_sample": 7842,
+          "syn_sample": 9717,
+          "curve_r": 0.03500047714019431
+        }
+      ]
+    }
+  },
+  "leave_mixcolumns_out": {
+    "excluded_dataset_samples": [
+      7524,
+      14886
+    ],
+    "MC": {
+      "summary": {
+        "real_mean_peak": 0.41683631511943986,
+        "syn_mean_peak": 0.3821775287541632,
+        "curve_similarity": 0.20144208624126422,
+        "median_peak_offset": 7.0
+      },
+      "bytes": [
+        {
+          "byte": 0,
+          "real_peak": 0.37178243480224293,
+          "syn_peak": 0.39085378033489293,
+          "real_sample": 7837,
+          "syn_sample": 7846,
+          "curve_r": 0.2281022143763062
+        },
+        {
+          "byte": 1,
+          "real_peak": 0.36416397335975204,
+          "syn_peak": 0.4568931204024257,
+          "real_sample": 8191,
+          "syn_sample": 8190,
+          "curve_r": 0.20939213525606468
+        },
+        {
+          "byte": 2,
+          "real_peak": 0.35851738514790965,
+          "syn_peak": 0.4076483600862284,
+          "real_sample": 8555,
+          "syn_sample": 8551,
+          "curve_r": 0.18988481766542664
+        },
+        {
+          "byte": 3,
+          "real_peak": 0.4875910223983089,
+          "syn_peak": 0.25432984339807896,
+          "real_sample": 8979,
+          "syn_sample": 8979,
+          "curve_r": 0.20085189741373377
+        },
+        {
+          "byte": 4,
+          "real_peak": 0.37758155663179566,
+          "syn_peak": 0.440008803502944,
+          "real_sample": 9790,
+          "syn_sample": 9800,
+          "curve_r": 0.17748301505126332
+        },
+        {
+          "byte": 5,
+          "real_peak": 0.41720112301446505,
+          "syn_peak": 0.4839480043183522,
+          "real_sample": 10143,
+          "syn_sample": 10142,
+          "curve_r": 0.25838258355005844
+        },
+        {
+          "byte": 6,
+          "real_peak": 0.38225079051737654,
+          "syn_peak": 0.4223553688986855,
+          "real_sample": 10504,
+          "syn_sample": 10502,
+          "curve_r": 0.21370467220672038
+        },
+        {
+          "byte": 7,
+          "real_peak": 0.522103389233742,
+          "syn_peak": 0.2881671440117618,
+          "real_sample": 10940,
+          "syn_sample": 10940,
+          "curve_r": 0.19017181653134
+        },
+        {
+          "byte": 8,
+          "real_peak": 0.3985226333210462,
+          "syn_peak": 0.41126955302181645,
+          "real_sample": 11744,
+          "syn_sample": 11752,
+          "curve_r": 0.1818408719377433
+        },
+        {
+          "byte": 9,
+          "real_peak": 0.3839683611782259,
+          "syn_peak": 0.39392452452472404,
+          "real_sample": 12103,
+          "syn_sample": 12096,
+          "curve_r": 0.2183026818173343
+        },
+        {
+          "byte": 10,
+          "real_peak": 0.4106020939881517,
+          "syn_peak": 0.4205897979103162,
+          "real_sample": 12457,
+          "syn_sample": 12448,
+          "curve_r": 0.22137233634925066
+        },
+        {
+          "byte": 11,
+          "real_peak": 0.491262177387341,
+          "syn_peak": 0.2435506258182686,
+          "real_sample": 12893,
+          "syn_sample": 12885,
+          "curve_r": 0.17065390318800366
+        },
+        {
+          "byte": 12,
+          "real_peak": 0.36834117101797537,
+          "syn_peak": 0.4354329303827566,
+          "real_sample": 13697,
+          "syn_sample": 13706,
+          "curve_r": 0.22926127415547728
+        },
+        {
+          "byte": 13,
+          "real_peak": 0.40267279678786033,
+          "syn_peak": 0.4145984397674874,
+          "real_sample": 14049,
+          "syn_sample": 14050,
+          "curve_r": 0.20695109680195778
+        },
+        {
+          "byte": 14,
+          "real_peak": 0.3672248387415044,
+          "syn_peak": 0.43987474345666633,
+          "real_sample": 14409,
+          "syn_sample": 14400,
+          "curve_r": 0.21391285963633097
+        },
+        {
+          "byte": 15,
+          "real_peak": 0.5655952943833399,
+          "syn_peak": 0.21139542023120628,
+          "real_sample": 14838,
+          "syn_sample": 14845,
+          "curve_r": 0.11280520392321616
+        }
+      ]
+    },
+    "SB": {
+      "summary": {
+        "real_mean_peak": 0.40824820522715505,
+        "syn_mean_peak": 0.3876209391771928,
+        "curve_similarity": 0.4237984513177991,
+        "median_peak_offset": 1.0
+      },
+      "bytes": [
+        {
+          "byte": 0,
+          "real_peak": 0.43848570151031563,
+          "syn_peak": 0.3809102880207648,
+          "real_sample": 2286,
+          "syn_sample": 2284,
+          "curve_r": 0.42235546412425296
+        },
+        {
+          "byte": 1,
+          "real_peak": 0.34827308579535116,
+          "syn_peak": 0.44090343789698716,
+          "real_sample": 3385,
+          "syn_sample": 3348,
+          "curve_r": 0.3782878363300085
+        },
+        {
+          "byte": 2,
+          "real_peak": 0.40197694942036166,
+          "syn_peak": 0.3360323240293881,
+          "real_sample": 4440,
+          "syn_sample": 6675,
+          "curve_r": 0.44548806713019606
+        },
+        {
+          "byte": 3,
+          "real_peak": 0.4320062952872891,
+          "syn_peak": 0.39411728713511496,
+          "real_sample": 5473,
+          "syn_sample": 5472,
+          "curve_r": 0.48291280049005614
+        },
+        {
+          "byte": 4,
+          "real_peak": 0.4421751534942612,
+          "syn_peak": 0.3877250182757592,
+          "real_sample": 2518,
+          "syn_sample": 2519,
+          "curve_r": 0.3664128225619663
+        },
+        {
+          "byte": 5,
+          "real_peak": 0.36642014437181175,
+          "syn_peak": 0.3578483470984492,
+          "real_sample": 3580,
+          "syn_sample": 3581,
+          "curve_r": 0.40663767270344103
+        },
+        {
+          "byte": 6,
+          "real_peak": 0.4407555271685933,
+          "syn_peak": 0.40520821851023386,
+          "real_sample": 4644,
+          "syn_sample": 4644,
+          "curve_r": 0.43702863848544216
+        },
+        {
+          "byte": 7,
+          "real_peak": 0.42937227436426983,
+          "syn_peak": 0.4182569565392426,
+          "real_sample": 5706,
+          "syn_sample": 5706,
+          "curve_r": 0.47627877935509527
+        },
+        {
+          "byte": 8,
+          "real_peak": 0.40486004933595926,
+          "syn_peak": 0.403965160654869,
+          "real_sample": 2754,
+          "syn_sample": 2753,
+          "curve_r": 0.37385846855147276
+        },
+        {
+          "byte": 9,
+          "real_peak": 0.3900455674768882,
+          "syn_peak": 0.36114651799748276,
+          "real_sample": 6416,
+          "syn_sample": 3815,
+          "curve_r": 0.425216251395216
+        },
+        {
+          "byte": 10,
+          "real_peak": 0.41341270781588363,
+          "syn_peak": 0.36878077171615503,
+          "real_sample": 4880,
+          "syn_sample": 4880,
+          "curve_r": 0.43384292339526553
+        },
+        {
+          "byte": 11,
+          "real_peak": 0.4158880274178917,
+          "syn_peak": 0.4176912705055191,
+          "real_sample": 6915,
+          "syn_sample": 5940,
+          "curve_r": 0.5096054923232297
+        },
+        {
+          "byte": 12,
+          "real_peak": 0.3829231269574946,
+          "syn_peak": 0.3494270391112434,
+          "real_sample": 3025,
+          "syn_sample": 2988,
+          "curve_r": 0.35758187202641145
+        },
+        {
+          "byte": 13,
+          "real_peak": 0.3902460906262912,
+          "syn_peak": 0.40589265772652666,
+          "real_sample": 4050,
+          "syn_sample": 4050,
+          "curve_r": 0.3998489424008864
+        },
+        {
+          "byte": 14,
+          "real_peak": 0.4247250732114853,
+          "syn_peak": 0.3622923423203074,
+          "real_sample": 5115,
+          "syn_sample": 5113,
+          "curve_r": 0.44116550275172345
+        },
+        {
+          "byte": 15,
+          "real_peak": 0.41040550938033377,
+          "syn_peak": 0.41173738929704246,
+          "real_sample": 6175,
+          "syn_sample": 6175,
+          "curve_r": 0.42425368706012145
+        }
+      ]
+    }
+  },
+  "synthetic_key_recovery": "CAFEBABEDEADBEAFCAFEBABEDEADBEAF",
+  "seconds": 188.9559268951416
+}

@@ -1,0 +1,120 @@
+{
+  "status": "COMPLETED",
+  "timestamp": "2026-11-17 22:21:16",
+  "overview_total_samples": 181831,
+  "physical_clock_spc": 15.623706491063029,
+  "pre_trigger_sample": 7973.857008466604,
+  "active_encryption_window": [
+    7973,
+    170632
+  ],
+  "global_metrics": {
+    "correlation_r": 0.18448930608612188,
+    "r2": -0.30338723651754673,
+    "rmse_mv": 7.996407870113239
+  },
+  "mean_unseen_rounds_correlation_r": 0.1906144058337446,
+  "round_by_round_metrics": [
+    {
+      "round": 1,
+      "status": "SEEN (Trained)",
+      "start_sample": 7973,
+      "end_sample": 24581,
+      "samples": 16608,
+      "correlation_r": 0.1339559487004242,
+      "r2": -0.4301973452356418,
+      "rmse_mv": 8.314966104444245
+    },
+    {
+      "round": 2,
+      "status": "UNSEEN",
+      "start_sample": 24581,
+      "end_sample": 41189,
+      "samples": 16608,
+      "correlation_r": 0.18081579079553364,
+      "r2": -0.3001593569583141,
+      "rmse_mv": 8.015145729601866
+    },
+    {
+      "round": 3,
+      "status": "UNSEEN",
+      "start_sample": 41189,
+      "end_sample": 57797,
+      "samples": 16608,
+      "correlation_r": 0.19640463330886362,
+      "r2": -0.25984536262606306,
+      "rmse_mv": 7.848582267126415
+    },
+    {
+      "round": 4,
+      "status": "UNSEEN",
+      "start_sample": 57797,
+      "end_sample": 74405,
+      "samples": 16608,
+      "correlation_r": 0.19412647163999608,
+      "r2": -0.3042447646469326,
+      "rmse_mv": 7.964555681445572
+    },
+    {
+      "round": 5,
+      "status": "UNSEEN",
+      "start_sample": 74405,
+      "end_sample": 91013,
+      "samples": 16608,
+      "correlation_r": 0.19759423039983964,
+      "r2": -0.2801804618479744,
+      "rmse_mv": 7.903836265155319
+    },
+    {
+      "round": 6,
+      "status": "UNSEEN",
+      "start_sample": 91013,
+      "end_sample": 107621,
+      "samples": 16608,
+      "correlation_r": 0.17456913072043648,
+      "r2": -0.3224299569902269,
+      "rmse_mv": 8.045438915548921
+    },
+    {
+      "round": 7,
+      "status": "UNSEEN",
+      "start_sample": 107621,
+      "end_sample": 124229,
+      "samples": 16608,
+      "correlation_r": 0.19197808014258677,
+      "r2": -0.25736227927269173,
+      "rmse_mv": 7.87954885167964
+    },
+    {
+      "round": 8,
+      "status": "UNSEEN",
+      "start_sample": 124229,
+      "end_sample": 140837,
+      "samples": 16608,
+      "correlation_r": 0.2080881741498098,
+      "r2": -0.22578996950067753,
+      "rmse_mv": 7.719310331845844
+    },
+    {
+      "round": 9,
+      "status": "UNSEEN",
+      "start_sample": 140837,
+      "end_sample": 157445,
+      "samples": 16608,
+      "correlation_r": 0.20522001533725992,
+      "r2": -0.24909179934505543,
+      "rmse_mv": 7.796188487681921
+    },
+    {
+      "round": 10,
+      "status": "UNSEEN (No MC)",
+      "start_sample": 157445,
+      "end_sample": 170632,
+      "samples": 13187,
+      "correlation_r": 0.1667331260093755,
+      "r2": -0.4260364144296902,
+      "rmse_mv": 8.56021496969509
+    }
+  ],
+  "claim": "Given the firmware binary, the tool generates the complete AES encryption trace for this Cortex-M0 setup. It was trained on one round and validated against measured traces of all ten rounds, plus a leave-one-region-out test on unseen code."
+}

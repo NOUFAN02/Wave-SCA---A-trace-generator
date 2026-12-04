@@ -1,0 +1,51 @@
+{
+  "evaluation_partition": "Held-Out Test Set (4,000 traces)",
+  "evaluation_window": [
+    2000,
+    9000
+  ],
+  "models": [
+    {
+      "model_name": "Model A: Textbook HW-Only",
+      "description": "HW only (standard SCA baseline)",
+      "pearson_r": -0.02907069775274563,
+      "p_value": 0.015002912944444708,
+      "r_squared": 0.0,
+      "rmse": 0.0068905572576518455,
+      "mae": 0.005492469172189593
+    },
+    {
+      "model_name": "Model B: HW + Instruction Type",
+      "description": "HW + microarchitectural opcode offsets",
+      "pearson_r": 0.014828172579237731,
+      "p_value": 0.21480509276253937,
+      "r_squared": 0.0,
+      "rmse": 0.00688994873490363,
+      "mae": 0.0054924867270422905
+    },
+    {
+      "model_name": "Model C: Full 8-Param Digital",
+      "description": "Full digital model + default RLC",
+      "pearson_r": 0.0010982747321774148,
+      "p_value": 0.9267998379132864,
+      "r_squared": 0.0,
+      "rmse": 0.006890014802480977,
+      "mae": 0.005493216967627535
+    },
+    {
+      "model_name": "Model D: Two-Stage Framework",
+      "description": "Full digital model + optimized RLC channel",
+      "pearson_r": 0.2693386238994603,
+      "p_value": 1.284740025833222e-116,
+      "r_squared": 0.02628712579549275,
+      "rmse": 0.006791299037347712,
+      "mae": 0.005409694786190766
+    }
+  ],
+  "incremental_contributions": {
+    "delta_r_instruction_type": 0.043898870331983364,
+    "delta_r_switching_dynamics": -0.013729897847060316,
+    "delta_r_rlc_channel_optimization": 0.26824034916728284,
+    "total_pearson_r_gain": 0.2984093216522059
+  }
+}

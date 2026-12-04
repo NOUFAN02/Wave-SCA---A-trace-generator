@@ -1,0 +1,11 @@
+{
+    "n_group_a": 50,
+    "n_group_b": 50,
+    "num_samples": 1200,
+    "max_abs_t": 14.592680797973816,
+    "max_leaking_sample": 225,
+    "num_leaking_samples": 280,
+    "percentage_leaking": 23.333333333333332,
+    "is_leaking": true,
+    "threshold": 4.5
+}

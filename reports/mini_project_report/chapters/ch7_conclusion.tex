@@ -1,0 +1,48 @@
+\chapter{Conclusion and Future Work}
+
+\section{Summary of Work}
+This project developed an instruction-level, waveform-level power-trace simulator for an ARM
+Cortex-M0 executing AES-128. Unlike existing instruction-level simulators that output a leakage
+value per instruction, the proposed model synthesises the complete continuous power waveform,
+$v(t)=s(t)+d(t)+n(t)$, from a firmware binary. The device is characterised once from measured
+traces: a library of per-instruction shared pulse shapes, a set of data-dependent leakage pulses,
+and a coloured-noise model are learned by ridge regression. Given any firmware on the same device,
+the system emulates its execution, places each instruction on a calibrated clock, transfers the
+learned pulses by instruction type, and generates a full ten-round trace without new measurement.
+
+\section{Achievement of Objectives}
+All four objectives of Chapter~1 were met. \textbf{Objective~1} and \textbf{Objective~2} were
+achieved by the emulation-plus-synthesis pipeline and the three calibrated model components.
+\textbf{Objective~3} was achieved through validation: the model reconstructs unseen rounds at
+$R^2=0.61$ (versus $0.42$ and $0.15$ for the baselines), reproduces measured round-1 CPA leakage to
+within a few percent, and recovers the full key from synthetic traces, matching a real-trace
+attack on the device build. \textbf{Objective~4} was achieved by demonstrating key recovery from
+synthetic traces across five different firmware builds and by delivering an interactive dashboard
+that walks through trace generation, leakage localisation, and key recovery.
+
+\section{Limitations}
+The model is specific to one physical device and one key dataset, assumes the same device across
+firmwares, and provides predictions that cannot be numerically validated for firmware without real
+traces. Its accuracy depends on the fraction of instruction types already profiled, and its
+advantage over a simpler cycle-level baseline is strongest for waveform fidelity. The current scope
+covers an unprotected AES implementation only.
+
+\section{Future Work}
+Several extensions follow naturally from this work:
+\begin{itemize}[leftmargin=1.4em]
+\item \textbf{Multiple devices.} Characterise additional Cortex-M0 devices and study how pulse
+libraries transfer across devices, moving towards device-independent calibration.
+\item \textbf{Protected implementations.} Extend the model to masked AES and use it to compare the
+leakage of protected versus unprotected firmware, supporting countermeasure evaluation.
+\item \textbf{Automated leakage evaluation.} Integrate TVLA and automated leakage-point reporting
+so that a developer receives a leakage assessment directly from a firmware binary.
+\item \textbf{Broader instruction coverage.} Profile a wider instruction set so that firmware
+beyond tiny-AES (and more aggressively optimised builds) is synthesised accurately.
+\item \textbf{Other side channels.} Investigate whether the same waveform-synthesis approach
+applies to electromagnetic traces.
+\end{itemize}
+
+In conclusion, the project delivers a working, validated, and honestly-evaluated system that
+synthesises realistic power traces for firmware in software, and demonstrates two practical uses
+--- firmware leakage evaluation and data-efficient profiled attacks --- that make waveform-level
+simulation a useful tool for secure embedded development.

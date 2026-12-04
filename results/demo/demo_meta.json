@@ -1,0 +1,135 @@
+{
+  "models": [
+    "Ours",
+    "ABBY-style",
+    "ELMO"
+  ],
+  "n_plaintexts": 50,
+  "window_dataset": [
+    150,
+    14850
+  ],
+  "standing_metrics": [
+    {
+      "metric": "Rounds 2-10 waveform R2",
+      "baseline": 0.416699984406185,
+      "ours": 0.6108570400929414,
+      "real": null
+    },
+    {
+      "metric": "Rounds 2-10 waveform r",
+      "baseline": 0.7132401904350888,
+      "ours": 0.7911227390546264,
+      "real": null
+    },
+    {
+      "metric": "Round-1 held-out R2 (mean trace)",
+      "baseline": 0.41464357819300546,
+      "ours": 0.518183518344304,
+      "real": null
+    },
+    {
+      "metric": "Trace-to-trace variance explained",
+      "baseline": 0.029119452777260135,
+      "ours": 0.03559624726482913,
+      "real": null
+    },
+    {
+      "metric": "Best-sample variance explained",
+      "baseline": 0.32072223821702395,
+      "ours": 0.3402809507475387,
+      "real": null
+    },
+    {
+      "metric": "ARK0 CPA peak |r|",
+      "baseline": 0.26697667898999655,
+      "ours": 0.29914577254496644,
+      "real": 0.3425250928204165
+    },
+    {
+      "metric": "ARK0 CPA-curve similarity",
+      "baseline": 0.16981378229826294,
+      "ours": 0.18811609486897957,
+      "real": null
+    },
+    {
+      "metric": "SB CPA peak |r|",
+      "baseline": 0.38023449623314487,
+      "ours": 0.3926829637935675,
+      "real": 0.40824820522715505
+    },
+    {
+      "metric": "SB CPA-curve similarity",
+      "baseline": 0.3710177867536514,
+      "ours": 0.4274837318878519,
+      "real": null
+    },
+    {
+      "metric": "MC CPA peak |r|",
+      "baseline": 0.40384567187192255,
+      "ours": 0.41269256361727624,
+      "real": 0.41683631511943986
+    },
+    {
+      "metric": "MC CPA-curve similarity",
+      "baseline": 0.24855144076986727,
+      "ours": 0.2522357169401985,
+      "real": null
+    },
+    {
+      "metric": "ARK1 CPA peak |r|",
+      "baseline": 0.1764367485538972,
+      "ours": 0.17800606190772378,
+      "real": 0.1770572914972914
+    },
+    {
+      "metric": "ARK1 CPA-curve similarity",
+      "baseline": 0.07261209509838559,
+      "ours": 0.0775794974007026,
+      "real": null
+    },
+    {
+      "metric": "Leave-MC-out: MC CPA peak |r|",
+      "baseline": 0.4094910198003252,
+      "ours": 0.3821775287541632,
+      "real": 0.41683631511943986
+    }
+  ],
+  "leakage_table": {
+    "ARK0": {
+      "real": 0.3425250928204165,
+      "ours": 0.29914577254496644,
+      "abby": 0.26697667898999655,
+      "elmo": 0.14048395693363624
+    },
+    "SB": {
+      "real": 0.40824820522715505,
+      "ours": 0.3926829637935675,
+      "abby": 0.38023449623314487,
+      "elmo": 0.1660870310122694
+    },
+    "MC": {
+      "real": 0.41683631511943986,
+      "ours": 0.41269256361727624,
+      "abby": 0.40384567187192255,
+      "elmo": 0.13868403516194983
+    },
+    "ARK1": {
+      "real": 0.1770572914972914,
+      "ours": 0.17800606190772378,
+      "abby": 0.1764367485538972,
+      "elmo": 0.12865199798931734
+    }
+  },
+  "mean_per_trace_r": {
+    "Ours": 0.8281822800636292,
+    "ABBY-style": 0.730766773223877,
+    "ELMO": 0.44055384397506714
+  },
+  "rounds2_10_r2": {
+    "ELMO": 0.15128644631486005,
+    "ABBY-style": 0.416699984406185,
+    "Ours": 0.6108570400929414
+  },
+  "key_hex": "CAFEBABEDEADBEAFCAFEBABEDEADBEAF"
+}

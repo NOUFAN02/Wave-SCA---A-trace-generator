@@ -1,0 +1,158 @@
+{
+  "overview": {
+    "path": "overview_trace.npy",
+    "shape": [
+      181831
+    ],
+    "dtype": "float64",
+    "ndim": 1,
+    "file_size_bytes": 1454776,
+    "min": -0.01836161640825296,
+    "max": 0.049615431571236726,
+    "mean": 0.0001301182347953223,
+    "std": 0.006720032019115884
+  },
+  "plaintext": {
+    "total_lines": 10000,
+    "unique_lines": 10000,
+    "byte_length": 16,
+    "byte_stats": [
+      {
+        "byte_index": 0,
+        "entropy": 7.979995838373691,
+        "unique_values": 256,
+        "mean": 127.1138,
+        "std": 74.38458206886693
+      },
+      {
+        "byte_index": 1,
+        "entropy": 7.979899271132911,
+        "unique_values": 256,
+        "mean": 127.4715,
+        "std": 73.87403189044171
+      },
+      {
+        "byte_index": 2,
+        "entropy": 7.981755514099172,
+        "unique_values": 256,
+        "mean": 127.9677,
+        "std": 73.38931977277075
+      },
+      {
+        "byte_index": 3,
+        "entropy": 7.982461822197249,
+        "unique_values": 256,
+        "mean": 126.8483,
+        "std": 74.0752123662835
+      },
+      {
+        "byte_index": 4,
+        "entropy": 7.982430621528849,
+        "unique_values": 256,
+        "mean": 126.342,
+        "std": 73.76276591885637
+      },
+      {
+        "byte_index": 5,
+        "entropy": 7.982931188724189,
+        "unique_values": 256,
+        "mean": 127.5694,
+        "std": 73.64409537525735
+      },
+      {
+        "byte_index": 6,
+        "entropy": 7.981930891168785,
+        "unique_values": 256,
+        "mean": 128.1305,
+        "std": 73.83808143329564
+      },
+      {
+        "byte_index": 7,
+        "entropy": 7.981727792843997,
+        "unique_values": 256,
+        "mean": 125.4686,
+        "std": 73.93022936553085
+      },
+      {
+        "byte_index": 8,
+        "entropy": 7.983648707879159,
+        "unique_values": 256,
+        "mean": 127.2554,
+        "std": 73.71604011909484
+      },
+      {
+        "byte_index": 9,
+        "entropy": 7.978846673237873,
+        "unique_values": 256,
+        "mean": 125.9576,
+        "std": 73.95969714810899
+      },
+      {
+        "byte_index": 10,
+        "entropy": 7.981343175612505,
+        "unique_values": 256,
+        "mean": 125.6558,
+        "std": 74.40530845551277
+      },
+      {
+        "byte_index": 11,
+        "entropy": 7.9780333706670605,
+        "unique_values": 256,
+        "mean": 128.4799,
+        "std": 73.69303085088848
+      },
+      {
+        "byte_index": 12,
+        "entropy": 7.981695311047708,
+        "unique_values": 256,
+        "mean": 126.6425,
+        "std": 73.43268545920134
+      },
+      {
+        "byte_index": 13,
+        "entropy": 7.9800761811454946,
+        "unique_values": 256,
+        "mean": 126.8561,
+        "std": 73.90771943978518
+      },
+      {
+        "byte_index": 14,
+        "entropy": 7.984539100863234,
+        "unique_values": 256,
+        "mean": 125.8888,
+        "std": 73.46939386275076
+      },
+      {
+        "byte_index": 15,
+        "entropy": 7.982497607020486,
+        "unique_values": 256,
+        "mean": 126.7751,
+        "std": 73.80456029264046
+      }
+    ],
+    "is_counter": false
+  },
+  "traces": {
+    "num_traces": 10000,
+    "num_samples": 15000,
+    "dtype": "float64",
+    "file_size_gb": 1.1175872087478638,
+    "global_min": -0.023049688682700527,
+    "global_max": 0.03047246978390917,
+    "mean_amplitude": 0.0002947984861433281,
+    "std_amplitude": 0.006736793703923194,
+    "alignment_lags": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "strictly_aligned": true
+  }
+}

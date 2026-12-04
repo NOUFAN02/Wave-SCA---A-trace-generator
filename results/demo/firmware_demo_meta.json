@@ -1,0 +1,98 @@
+{
+  "key_hex": "CAFEBABEDEADBEAFCAFEBABEDEADBEAF",
+  "n_synthetic": 300,
+  "firmwares": [
+    {
+      "key": "device",
+      "label": "Device build (-Os)",
+      "desc": "The calibrated reference: tiny-AES, gcc 7.2.1 -Os. Has real measured traces.",
+      "instrs": 6220,
+      "cycles": 10411,
+      "window": [
+        12134,
+        16424
+      ],
+      "groups_matched": [
+        15,
+        16
+      ],
+      "recovered": 16,
+      "mean_rank": 0.0,
+      "has_real": true,
+      "recovered_real": 16,
+      "n_real": 1000
+    },
+    {
+      "key": "O0",
+      "label": "tiny-AES -O0",
+      "desc": "Unoptimised build: ~30k instructions, very different machine code.",
+      "instrs": 29951,
+      "cycles": 42760,
+      "window": [
+        12134,
+        24954
+      ],
+      "groups_matched": [
+        17,
+        18
+      ],
+      "recovered": 16,
+      "mean_rank": 0.0,
+      "has_real": false
+    },
+    {
+      "key": "O1",
+      "label": "tiny-AES -O1",
+      "desc": "Lightly optimised build.",
+      "instrs": 6269,
+      "cycles": 9507,
+      "window": [
+        12134,
+        15814
+      ],
+      "groups_matched": [
+        10,
+        11
+      ],
+      "recovered": 16,
+      "mean_rank": 0.0,
+      "has_real": false
+    },
+    {
+      "key": "O2",
+      "label": "tiny-AES -O2",
+      "desc": "Optimised build.",
+      "instrs": 5834,
+      "cycles": 8306,
+      "window": [
+        12134,
+        15393
+      ],
+      "groups_matched": [
+        11,
+        14
+      ],
+      "recovered": 15,
+      "mean_rank": 0.0625,
+      "has_real": false
+    },
+    {
+      "key": "O3",
+      "label": "tiny-AES -O3",
+      "desc": "Aggressively optimised: ~4k instructions, tightest timing.",
+      "instrs": 4105,
+      "cycles": 5783,
+      "window": [
+        12134,
+        13799
+      ],
+      "groups_matched": [
+        14,
+        23
+      ],
+      "recovered": 14,
+      "mean_rank": 9.3125,
+      "has_real": false
+    }
+  ]
+}

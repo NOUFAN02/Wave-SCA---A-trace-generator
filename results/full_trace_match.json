@@ -1,0 +1,18 @@
+{
+  "build": "tiny-AES gcc 7.2.1 -Os",
+  "samples_per_cycle": 15.584,
+  "full_window": [
+    150,
+    14850
+  ],
+  "full_window_r2": 0.21649764456028942,
+  "region_r2": {
+    "AddRoundKey+pre (150-2150)": 0.11074494872483964,
+    "SubBytes (2150-6300)": 0.594238047062724,
+    "ShiftRows/MixColumns (6300-10500)": -0.06069807170426156,
+    "round2 start (10500-14850)": -0.05183568612014677
+  },
+  "per_trace_r": 0.5551288927580501,
+  "rho_sbox_median": 0.37359130307563093,
+  "cpa_bytes_recovered": 16
+}

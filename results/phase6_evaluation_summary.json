@@ -1,0 +1,108 @@
+{
+  "model_comparison": [
+    {
+      "model_name": "Basic HW: SBox(P ^ K)",
+      "byte_idx": 0,
+      "target_key": "0xCA",
+      "train_candidate": "0xCA",
+      "train_corr": 0.3829,
+      "train_sample": 2285,
+      "train_margin": 0.2473,
+      "val_corr": 0.3976,
+      "val_rank_target": 1,
+      "fold_stability_cv": 0.0698,
+      "compute_time_ms": 22.14
+    },
+    {
+      "model_name": "Basic HW: AddRoundKey (P ^ K)",
+      "byte_idx": 0,
+      "target_key": "0xCA",
+      "train_candidate": "0xCA",
+      "train_corr": 0.2287,
+      "train_sample": 2152,
+      "train_margin": 0.0,
+      "val_corr": -0.2081,
+      "val_rank_target": 4,
+      "fold_stability_cv": 0.0807,
+      "compute_time_ms": 14.48
+    },
+    {
+      "model_name": "Register Overwrite HD: HD(P, SBox)",
+      "byte_idx": 0,
+      "target_key": "0xCA",
+      "train_candidate": "0x3B",
+      "train_corr": -0.1604,
+      "train_sample": 2215,
+      "train_margin": 0.0035,
+      "val_corr": -0.1337,
+      "val_rank_target": 84,
+      "fold_stability_cv": 0.9034,
+      "compute_time_ms": 18.41
+    },
+    {
+      "model_name": "Sequential State HD: HD(SBox0, SBox4)",
+      "byte_idx": 4,
+      "target_key": "0xDE",
+      "train_candidate": "0xA3",
+      "train_corr": -0.103,
+      "train_sample": 2613,
+      "train_margin": 0.0021,
+      "val_corr": 0.0512,
+      "val_rank_target": 8,
+      "fold_stability_cv": 1.6197,
+      "compute_time_ms": 30.35
+    }
+  ],
+  "noise_sensitivity": [
+    {
+      "noise_sigma": 0.0,
+      "signal_to_injected_noise_ratio": null,
+      "candidate": "0xCA",
+      "correlation": 0.3829,
+      "margin": 0.2473,
+      "target_rank": 1
+    },
+    {
+      "noise_sigma": 0.001,
+      "signal_to_injected_noise_ratio": 8.04,
+      "candidate": "0xCA",
+      "correlation": -0.2488,
+      "margin": 0.1404,
+      "target_rank": 1
+    },
+    {
+      "noise_sigma": 0.002,
+      "signal_to_injected_noise_ratio": 4.02,
+      "candidate": "0xCA",
+      "correlation": -0.1395,
+      "margin": 0.0331,
+      "target_rank": 1
+    },
+    {
+      "noise_sigma": 0.005,
+      "signal_to_injected_noise_ratio": 1.61,
+      "candidate": "0xEE",
+      "correlation": -0.1007,
+      "margin": 0.0006,
+      "target_rank": 4
+    },
+    {
+      "noise_sigma": 0.01,
+      "signal_to_injected_noise_ratio": 0.8,
+      "candidate": "0x06",
+      "correlation": -0.1057,
+      "margin": 0.009,
+      "target_rank": 47
+    },
+    {
+      "noise_sigma": 0.02,
+      "signal_to_injected_noise_ratio": 0.4,
+      "candidate": "0xF0",
+      "correlation": -0.0985,
+      "margin": 0.0031,
+      "target_rank": 63
+    }
+  ],
+  "memory_profile_mb": 120.0,
+  "cross_device_note": "Evaluated on local dataset. Cross-device generalization cannot be claimed from a single hardware platform without multi-target acquisition."
+}

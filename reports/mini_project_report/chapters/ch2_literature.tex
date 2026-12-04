@@ -1,0 +1,85 @@
+\chapter{Literature Review and Related Work}
+
+\section{Introduction}
+This chapter reviews the foundational concepts of power side-channel analysis, the principal
+attack techniques, and the existing body of work on software leakage simulation. It then
+identifies the specific gap that this project addresses.
+
+\section{Power Leakage and Attack Techniques}
+The dynamic power consumed by a CMOS circuit when it switches is approximately
+$P \propto \alpha C V^2 f$, where $\alpha$ is the switching activity. Because $\alpha$ depends on
+the data being processed, the power trace carries data-dependent information. Two leakage models
+dominate practice: the \emph{Hamming weight} (HW) model, in which leakage is proportional to the
+number of set bits in a processed value, and the \emph{Hamming distance} (HD) model, in which it
+is proportional to the number of bits that flip between two successive values.
+
+\textbf{Differential and Correlation Power Analysis.} Kocher \emph{et al.}~\cite{dpa} introduced
+DPA, which partitions traces by a predicted bit and detects a difference of means. Brier
+\emph{et al.}~\cite{cpa} generalised this to CPA, which correlates the measured power at each
+sample against the HW/HD of a key-dependent intermediate (typically the AES S-box output
+$\mathrm{SBox}(p \oplus k)$) over all $256$ key-byte hypotheses; the correct key produces the
+highest absolute correlation. CPA is the attack used for evaluation in this project.
+
+\textbf{Profiled (template) attacks.} Chari \emph{et al.}~\cite{template} proposed template
+attacks, in which an attacker first builds statistical models (templates) of the leakage at
+chosen points of interest using a profiling device, then classifies traces from a target device.
+Profiled attacks are the most powerful class but require a large profiling set --- precisely the
+measurement cost this project seeks to reduce. Evaluation quality is commonly summarised by the
+\emph{guessing entropy} (the average rank of the correct key) as a function of the number of
+attack traces~\cite{standaert}.
+
+\textbf{Leakage assessment.} The Test Vector Leakage Assessment (TVLA) methodology~\cite{tvla}
+provides a detection test (Welch's $t$-test) for the presence of leakage, independent of a
+specific attack, and is widely used for firmware evaluation.
+
+\section{Software Leakage Simulation}
+Rather than measuring every firmware, several works learn a reusable model of a device's leakage.
+
+\textbf{ELMO}~\cite{elmo} is a ``grey-box'' instruction-level leakage simulator for the ARM
+Cortex-M0. It characterises a device once and predicts, for each executed instruction, a scalar
+leakage value derived from the instruction type and the Hamming weight/distance of its operands.
+ELMO established that instruction-level models capture much of the exploitable leakage of a
+software AES implementation. Its published coefficients were characterised on an STM32F0 device.
+
+\textbf{ABBY}~\cite{abby} automates and refines the creation of fine-grained leakage models,
+learning data-dependent leakage at the granularity of individual instructions and micro-operations,
+and demonstrates that such models can drive realistic attacks. Both ELMO and ABBY operate at the
+level of a leakage \emph{value} per instruction or cycle.
+
+\textbf{Emulation and supporting tools.} These simulators rely on cycle-accurate or
+instruction-accurate CPU emulation to obtain the instruction stream and operand values. The
+Unicorn Engine~\cite{unicorn} provides a lightweight ARMv6-M emulator suitable for this purpose,
+and tiny-AES-c~\cite{tinyaes} is a compact, portable AES implementation widely used as a
+side-channel target. Automated leakage-removal tools such as Rosita~\cite{rosita} use an
+instruction leakage emulator in a feedback loop to rewrite code, illustrating the practical value
+of accurate software leakage models.
+
+\section{Summary and Research Gaps}
+Existing instruction-level simulators (ELMO, ABBY) share two properties: they \emph{reuse} a
+one-time device characterisation across firmwares, and they output a leakage \emph{value} per
+instruction or clock cycle. What they do not produce is the complete, continuous power
+\emph{waveform} --- the oscilloscope-level trace with realistic pulse shapes and noise --- for a
+given firmware. Consequently they cannot directly answer ``what will the trace of this firmware
+look like, and where exactly does it leak on that trace?''
+
+This project addresses that gap. It retains the instruction-level, reusable-characterisation
+paradigm but changes the output: it synthesises the full continuous waveform, calibrated to a
+real device, and shows that the synthetic trace is faithful enough to localise leakage and to
+recover the key. Table~\ref{tab:gap} summarises the positioning of this work relative to the
+baselines.
+
+\begin{table}[H]
+\centering
+\caption{Positioning of the proposed work relative to existing leakage simulators.}
+\label{tab:gap}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{p{3.2cm} p{3.6cm} p{5.2cm}}
+\toprule
+\textbf{Approach} & \textbf{Decomposition} & \textbf{Output}\\
+\midrule
+ELMO~\cite{elmo}  & Instruction-level & One leakage value per instruction\\
+ABBY~\cite{abby}  & Instruction-level & Fine-grained per-instruction leakage value\\
+\textbf{This work} & Instruction-level & \textbf{Full continuous power waveform} $v(t)=s(t)+d(t)+n(t)$\\
+\bottomrule
+\end{tabular}
+\end{table}

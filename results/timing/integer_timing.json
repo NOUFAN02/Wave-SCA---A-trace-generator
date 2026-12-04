@@ -1,0 +1,42 @@
+{
+  "groups": [
+    "load_flash",
+    "load_ram",
+    "store",
+    "bcond_taken",
+    "b_bl_bx",
+    "push_pop",
+    "muls"
+  ],
+  "baseline_rmse": 30.268115855122833,
+  "best_with_type_offsets": {
+    "rmse": 7.364553869029073,
+    "deltas": {
+      "load_flash": 0,
+      "load_ram": 0,
+      "store": 0,
+      "bcond_taken": 0,
+      "b_bl_bx": -1,
+      "push_pop": 2,
+      "muls": 2
+    },
+    "spc": 15.598985034093957,
+    "offset": 7841.347799312931,
+    "sb_offset": 32.44079929374365,
+    "mc_offset": -20.831846321315634
+  },
+  "best_without_type_offsets": {
+    "rmse": 12.42038178381911,
+    "deltas": {
+      "load_flash": 0,
+      "load_ram": 0,
+      "store": -1,
+      "bcond_taken": -1,
+      "b_bl_bx": -1,
+      "push_pop": 1,
+      "muls": 0
+    },
+    "spc": 18.193586286989056,
+    "offset": 7813.368850432626
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "Condition_1_Optimized_AES": {
+    "instructions": 21,
+    "cycles": 37,
+    "mean_leakage": 14.711905479431152,
+    "max_leakage": 32.150001525878906
+  },
+  "Condition_2_Stack_Spilling_O0": {
+    "instructions": 14,
+    "cycles": 26,
+    "mean_leakage": 10.728570938110352,
+    "max_leakage": 23.25
+  },
+  "Condition_3_ChaCha20_ARX": {
+    "instructions": 16,
+    "cycles": 16,
+    "mean_leakage": 7.199999809265137,
+    "max_leakage": 20.700000762939453
+  },
+  "Condition_4_Jitter_Countermeasure": {
+    "instructions": 11,
+    "cycles": 15,
+    "mean_leakage": 7.99545431137085,
+    "max_leakage": 22.899999618530273
+  }
+}

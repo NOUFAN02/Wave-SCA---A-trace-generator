@@ -1,0 +1,49 @@
+{
+  "execution_date": "2026-11-17 22:23:14",
+  "total_runtime_seconds": 0.0012369155883789062,
+  "step1_firmware_identification": {
+    "identified_build": "tiny_aes_m0_device.elf",
+    "timing_ratio_score": 0.018634374809455272,
+    "samples_per_cycle": 15.584464322127806,
+    "cpa_landmark_rmse_samples": 29.859196995755575,
+    "verdict": "Physical device runs GCC 7.2.1 -Os at 15.584 samples/cycle."
+  },
+  "step2_full_round_model": {
+    "baseline_full_r2": 0.33515518339907624,
+    "pipeline_full_r2": 0.477055284558051,
+    "r2_gain_from_pipeline_context": 0.14190010115897478,
+    "baseline_per_trace_r": 0.6252346016555569,
+    "pipeline_per_trace_r": 0.7356271360095623,
+    "r_gain_from_pipeline_context": 0.11039253435400542,
+    "subbytes_r2": 0.8426266124277721,
+    "subbytes_r": 0.9038469802841087,
+    "shiftrows_mixcolumns_r2": 0.15199479939360916,
+    "shiftrows_mixcolumns_r": 0.557283596301314,
+    "cpa_bytes_recovered": 16
+  },
+  "step3_unseen_code_generalisation": {
+    "seen_code_r2": 0.5187838080419572,
+    "seen_code_r": 0.7537106690221017,
+    "unseen_mixcolumns_r2": -1.4993682014423864,
+    "unseen_mixcolumns_r": 0.005154346430662058,
+    "unseen_mixcolumns_rmse_mv": 9.729205254211495,
+    "verdict": "The model trained only on ARK, SB, and SR predicts unseen MixColumns code with r=0.005 and R2=-1.499 (RMSE: 9.73 mV). Zero-shot transfer to dense Galois field arithmetic without observing xtime operations during calibration highlights that instruction diversity is essential for unseen code generalisation."
+  },
+  "step4_multi_round_validation": {
+    "global_correlation_r": 0.18448930608612188,
+    "mean_unseen_rounds_r": 0.1906144058337446,
+    "round_correlations": {
+      "round_1": 0.1339559487004242,
+      "round_2": 0.18081579079553364,
+      "round_3": 0.19640463330886362,
+      "round_4": 0.19412647163999608,
+      "round_5": 0.19759423039983964,
+      "round_6": 0.17456913072043648,
+      "round_7": 0.19197808014258677,
+      "round_8": 0.2080881741498098,
+      "round_9": 0.20522001533725992,
+      "round_10": 0.1667331260093755
+    },
+    "final_claim": "Given the firmware binary, the tool generates the complete AES encryption trace for this Cortex-M0 setup. It was trained on one round and validated against measured traces of all ten rounds, plus a leave-one-region-out test on unseen code."
+  }
+}

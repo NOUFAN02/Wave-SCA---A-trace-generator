@@ -1,0 +1,13 @@
+{
+  "train_traces": 1500,
+  "heldout_traces": [
+    6000,
+    6999
+  ],
+  "noise_std": 0.0007192840791032812,
+  "heldout_data_variance_explained": 0.0095788147622613,
+  "heldout_best_sample_variance_explained": 0.17854332343553136,
+  "heldout_full_r2_single_traces": 0.6686356530079783,
+  "spc": 15.623706491063029,
+  "seconds": 1076.6257629394531
+}

@@ -1,0 +1,78 @@
+\chapter{Introduction}
+
+\section{Background and Motivation}
+Cryptographic algorithms such as the Advanced Encryption Standard (AES) are mathematically
+secure, yet their physical implementations on microcontrollers can leak secret information
+through \emph{side channels} --- measurable physical quantities such as power consumption,
+electromagnetic emanation, or timing. In a power side channel, the instantaneous current drawn
+by a device depends on the data it processes, because switching a CMOS gate consumes energy
+proportional to the number of bits that change. By statistically correlating many power traces
+with hypotheses about intermediate values, an attacker can recover a secret key, a family of
+techniques known as Differential Power Analysis (DPA) and Correlation Power Analysis (CPA).
+
+Evaluating whether a given firmware leaks, and how strongly, is therefore an essential part of
+secure embedded development. However, side-channel evaluation is traditionally an expensive,
+hardware-bound activity. It requires the physical target device, an oscilloscope and measurement
+probe, a controlled acquisition bench, and the capture of thousands of traces. Crucially, every
+change to the firmware --- a new cipher, a countermeasure, a different compiler setting ---
+requires the entire measurement campaign to be repeated. This cost motivates the search for
+\emph{software} leakage models that can predict a device's side-channel behaviour without
+re-measuring it for each firmware.
+
+Instruction-level leakage simulators such as ELMO~\cite{elmo} and ABBY~\cite{abby} address this
+by learning, from a one-time characterisation of a device, how much each executed instruction
+leaks. Given a firmware they emulate its instruction stream and predict a leakage value per
+instruction or per clock cycle. These tools are valuable, but they stop short of producing the
+\emph{full continuous power waveform} that an oscilloscope actually records --- the sample-by-sample
+voltage trace, with its characteristic pulse shapes, ringing, and noise. A model that could
+synthesise that waveform from a firmware binary would let a developer visualise exactly where a
+design leaks, compare firmware variants directly on the trace, and build profiling attacks
+without a measurement bench.
+
+\section{Problem Statement}
+The central question of this project is:
+
+\begin{quote}
+\emph{After characterising a microcontroller once from a set of real measured power traces, can
+we generate a complete synthetic power trace for an arbitrary firmware running on the same
+device --- reproducing the measured waveform and its data-dependent key leakage accurately
+enough to localise leakage and to recover the secret key --- without any further hardware
+measurement?}
+\end{quote}
+
+The problem is thus to design an instruction-level, waveform-level power-trace simulator for an
+ARM Cortex-M0 executing AES, to calibrate it from measured data, and to validate that its
+synthetic traces are faithful enough for side-channel evaluation.
+
+\section{Objectives and Scope}
+The specific, measurable objectives of this work are:
+\begin{itemize}[leftmargin=1.4em]
+\item \textbf{Objective~1:} Build an instruction-level simulator that emulates a firmware on an
+ARM Cortex-M0 and synthesises the complete ten-round AES power trace as a continuous waveform.
+\item \textbf{Objective~2:} Calibrate, from measured traces, (i)~a shared plaintext-independent
+waveform, (ii)~a data-dependent key-leakage model, and (iii)~a device-noise model.
+\item \textbf{Objective~3:} Validate the synthetic traces against the real measurements using
+waveform fidelity ($R^2$), reproduction of CPA key-leakage, and a profiled key-recovery attack,
+and benchmark against the ELMO and ABBY leakage models.
+\item \textbf{Objective~4:} Demonstrate that the calibrated model generalises to other firmware
+builds on the same device, and package the system as an interactive dashboard.
+\end{itemize}
+
+\textbf{Scope and limitations.} The work targets a single ARM Cortex-M0 device and the AES-128
+implementation of tiny-AES-c, calibrated from one measured trace dataset with a fixed key. The
+model is tied to that physical device: it generalises across \emph{firmwares} on the same device
+(the pulse shapes are indexed by instruction type), but a \emph{different} device would require
+re-calibration. For firmware for which no real traces exist, the synthetic trace is a prediction
+that cannot be numerically validated, although its accuracy is bounded by the fraction of
+instruction types already profiled. Masked or protected implementations are outside the current
+scope and are identified as future work.
+
+\section{Organization of the Report}
+The remainder of this report is organised as follows. Chapter~2 reviews side-channel attacks and
+existing leakage simulators and identifies the research gap. Chapter~3 analyses the problem,
+states the system model, and lists the functional, non-functional, and resource requirements.
+Chapter~4 presents the proposed methodology and the design of each module, including the
+mathematical formulation of the waveform, leakage, and noise models. Chapter~5 describes the
+implementation, dataset, and the interactive dashboard. Chapter~6 reports and discusses the
+experimental results, including the comparison with baselines and the cross-firmware
+generalisation. Chapter~7 concludes and outlines future work.

@@ -1,0 +1,207 @@
+{
+  "description": "ABBY/ELMO-style refit: one value per instruction, one generic learned pulse",
+  "shared": {
+    "round1_heldout_r2": 0.41464357819300546,
+    "rounds": [
+      {
+        "round": 1,
+        "r": 0.710978283983261,
+        "r2": 0.4129404065353086
+      },
+      {
+        "round": 2,
+        "r": 0.7161896974957973,
+        "r2": 0.4226475461858398
+      },
+      {
+        "round": 3,
+        "r": 0.7162561437225713,
+        "r2": 0.4217223927267343
+      },
+      {
+        "round": 4,
+        "r": 0.7141550771857963,
+        "r2": 0.4189611502352941
+      },
+      {
+        "round": 5,
+        "r": 0.716866981066518,
+        "r2": 0.423199446464007
+      },
+      {
+        "round": 6,
+        "r": 0.7131647704533289,
+        "r2": 0.41763793996120957
+      },
+      {
+        "round": 7,
+        "r": 0.7110697037129328,
+        "r2": 0.41499735902759427
+      },
+      {
+        "round": 8,
+        "r": 0.7099070987574159,
+        "r2": 0.4124119388722529
+      },
+      {
+        "round": 9,
+        "r": 0.7096135606776242,
+        "r2": 0.41175295178096794
+      },
+      {
+        "round": 10,
+        "r": 0.7119386808438151,
+        "r2": 0.4069691344017651
+      }
+    ],
+    "rounds2_10_mean": {
+      "r": 0.7132401904350888,
+      "r2": 0.416699984406185
+    },
+    "n_coefficients": 26
+  },
+  "leakage": {
+    "n_coefficients": 32,
+    "heldout_variance_explained": 0.029119452777260135,
+    "heldout_best_sample": 0.32072223821702395,
+    "ops": {
+      "ARK0": {
+        "summary": {
+          "real_mean_peak": 0.3425250928204165,
+          "syn_mean_peak": 0.26697667898999655,
+          "curve_similarity": 0.16981378229826294,
+          "median_peak_offset": 9.0
+        }
+      },
+      "SB": {
+        "summary": {
+          "real_mean_peak": 0.40824820522715505,
+          "syn_mean_peak": 0.38023449623314487,
+          "curve_similarity": 0.3710177867536514,
+          "median_peak_offset": 19.5
+        }
+      },
+      "MC": {
+        "summary": {
+          "real_mean_peak": 0.41683631511943986,
+          "syn_mean_peak": 0.40384567187192255,
+          "curve_similarity": 0.24855144076986727,
+          "median_peak_offset": 8.0
+        }
+      },
+      "ARK1": {
+        "summary": {
+          "real_mean_peak": 0.1770572914972914,
+          "syn_mean_peak": 0.1764367485538972,
+          "curve_similarity": 0.07261209509838559,
+          "median_peak_offset": 106.5
+        }
+      }
+    },
+    "leave_mixcolumns_out": {
+      "MC": {
+        "summary": {
+          "real_mean_peak": 0.41683631511943986,
+          "syn_mean_peak": 0.4094910198003252,
+          "curve_similarity": 0.23833886807919472,
+          "median_peak_offset": 8.0
+        }
+      },
+      "SB": {
+        "summary": {
+          "real_mean_peak": 0.40824820522715505,
+          "syn_mean_peak": 0.39551899520987865,
+          "curve_similarity": 0.36302092743715253,
+          "median_peak_offset": 19.5
+        }
+      }
+    }
+  },
+  "comparison": [
+    {
+      "metric": "Rounds 2-10 waveform R2",
+      "baseline": 0.416699984406185,
+      "ours": 0.6108570400929414,
+      "real": null
+    },
+    {
+      "metric": "Rounds 2-10 waveform r",
+      "baseline": 0.7132401904350888,
+      "ours": 0.7911227390546264,
+      "real": null
+    },
+    {
+      "metric": "Round-1 held-out R2 (mean trace)",
+      "baseline": 0.41464357819300546,
+      "ours": 0.518183518344304,
+      "real": null
+    },
+    {
+      "metric": "Trace-to-trace variance explained",
+      "baseline": 0.029119452777260135,
+      "ours": 0.03559624726482913,
+      "real": null
+    },
+    {
+      "metric": "Best-sample variance explained",
+      "baseline": 0.32072223821702395,
+      "ours": 0.3402809507475387,
+      "real": null
+    },
+    {
+      "metric": "ARK0 CPA peak |r|",
+      "baseline": 0.26697667898999655,
+      "ours": 0.29914577254496644,
+      "real": 0.3425250928204165
+    },
+    {
+      "metric": "ARK0 CPA-curve similarity",
+      "baseline": 0.16981378229826294,
+      "ours": 0.18811609486897957,
+      "real": null
+    },
+    {
+      "metric": "SB CPA peak |r|",
+      "baseline": 0.38023449623314487,
+      "ours": 0.3926829637935675,
+      "real": 0.40824820522715505
+    },
+    {
+      "metric": "SB CPA-curve similarity",
+      "baseline": 0.3710177867536514,
+      "ours": 0.4274837318878519,
+      "real": null
+    },
+    {
+      "metric": "MC CPA peak |r|",
+      "baseline": 0.40384567187192255,
+      "ours": 0.41269256361727624,
+      "real": 0.41683631511943986
+    },
+    {
+      "metric": "MC CPA-curve similarity",
+      "baseline": 0.24855144076986727,
+      "ours": 0.2522357169401985,
+      "real": null
+    },
+    {
+      "metric": "ARK1 CPA peak |r|",
+      "baseline": 0.1764367485538972,
+      "ours": 0.17800606190772378,
+      "real": 0.1770572914972914
+    },
+    {
+      "metric": "ARK1 CPA-curve similarity",
+      "baseline": 0.07261209509838559,
+      "ours": 0.0775794974007026,
+      "real": null
+    },
+    {
+      "metric": "Leave-MC-out: MC CPA peak |r|",
+      "baseline": 0.4094910198003252,
+      "ours": 0.3821775287541632,
+      "real": 0.41683631511943986
+    }
+  ],
+  "seconds": 1110.9153728485107
+}

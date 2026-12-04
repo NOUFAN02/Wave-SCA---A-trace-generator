@@ -1,0 +1,33 @@
+{
+  "evaluation_partition": "Held-Out Test Set (4,000 physical traces, 40% split)",
+  "test_traces_count": 4000,
+  "test_plaintexts_simulated": 100,
+  "evaluation_region_samples": [
+    2000,
+    9000
+  ],
+  "hand_tuned_model_metrics": {
+    "pearson_r": 0.021409916672718705,
+    "p_value": 0.07326641379776568,
+    "r_squared": 0.0,
+    "rmse": 0.008184733144636277,
+    "mae": 0.006582616514512394
+  },
+  "calibrated_model_metrics": {
+    "pearson_r": 0.2693386238994603,
+    "p_value": 1.284740025833222e-116,
+    "r_squared": 0.02628712579549275,
+    "rmse": 0.006791299037347712,
+    "mae": 0.005409694786190766
+  },
+  "permutation_null_test": {
+    "num_permutations": 200,
+    "null_mean": 2.375830374961134e-06,
+    "null_std": 0.01237195462690995,
+    "null_95th_percentile": 0.025028551146688942,
+    "null_99th_percentile": 0.030537548602528344,
+    "null_max_correlation": 0.03290428078459091,
+    "empirical_p_value": 0.0,
+    "is_significant_p99": true
+  }
+}

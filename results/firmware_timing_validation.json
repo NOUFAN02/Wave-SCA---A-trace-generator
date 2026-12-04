@@ -1,0 +1,126 @@
+{
+  "firmware": "tiny_aes_m0_O2.elf",
+  "samples_per_cycle": 21.25,
+  "first_sbox_sample": 2286,
+  "total_cycles": 8306,
+  "total_instructions": 5834,
+  "timing_data_independent": true,
+  "bytes": [
+    {
+      "byte": 0,
+      "cycle": 0,
+      "measured": 2286,
+      "simulated": 2286.0,
+      "error": 0.0
+    },
+    {
+      "byte": 4,
+      "cycle": 11,
+      "measured": 2520,
+      "simulated": 2519.8,
+      "error": -0.2
+    },
+    {
+      "byte": 8,
+      "cycle": 22,
+      "measured": 2754,
+      "simulated": 2753.5,
+      "error": -0.5
+    },
+    {
+      "byte": 12,
+      "cycle": 33,
+      "measured": 2988,
+      "simulated": 2987.2,
+      "error": -0.8
+    },
+    {
+      "byte": 1,
+      "cycle": 50,
+      "measured": 3348,
+      "simulated": 3348.5,
+      "error": 0.5
+    },
+    {
+      "byte": 5,
+      "cycle": 61,
+      "measured": 3582,
+      "simulated": 3582.2,
+      "error": 0.2
+    },
+    {
+      "byte": 9,
+      "cycle": 72,
+      "measured": 3816,
+      "simulated": 3816.0,
+      "error": 0.0
+    },
+    {
+      "byte": 13,
+      "cycle": 83,
+      "measured": 4050,
+      "simulated": 4049.8,
+      "error": -0.2
+    },
+    {
+      "byte": 2,
+      "cycle": 100,
+      "measured": 4410,
+      "simulated": 4411.0,
+      "error": 1.0
+    },
+    {
+      "byte": 6,
+      "cycle": 111,
+      "measured": 4644,
+      "simulated": 4644.8,
+      "error": 0.8
+    },
+    {
+      "byte": 10,
+      "cycle": 122,
+      "measured": 4878,
+      "simulated": 4878.5,
+      "error": 0.5
+    },
+    {
+      "byte": 14,
+      "cycle": 133,
+      "measured": 5112,
+      "simulated": 5112.2,
+      "error": 0.2
+    },
+    {
+      "byte": 3,
+      "cycle": 150,
+      "measured": 5474,
+      "simulated": 5473.5,
+      "error": -0.5
+    },
+    {
+      "byte": 7,
+      "cycle": 161,
+      "measured": 5706,
+      "simulated": 5707.2,
+      "error": 1.2
+    },
+    {
+      "byte": 11,
+      "cycle": 172,
+      "measured": 5942,
+      "simulated": 5941.0,
+      "error": -1.0
+    },
+    {
+      "byte": 15,
+      "cycle": 183,
+      "measured": 6176,
+      "simulated": 6174.8,
+      "error": -1.2
+    }
+  ],
+  "max_abs_error": 1.2,
+  "tolerance": 3,
+  "best_fit_samples_per_cycle": 21.250085847963256,
+  "passed": true
+}

@@ -1,0 +1,43 @@
+{
+  "status": "calibrated",
+  "method": "Ordinary Least Squares (OLS) on physical Cortex-M0 power traces",
+  "n_training_traces_total": 6000,
+  "n_training_traces_profiled": 250,
+  "n_instruction_events_fitted": 28250,
+  "weights": {
+    "baseline_alu": 0.0013527353605184281,
+    "load_delta": 0.0031224956547742117,
+    "store_delta": 0.002827589626763816,
+    "reg_hd": -0.000473813528793872,
+    "mem_data_hw": -0.0005309418565636317,
+    "mem_data_hd": -0.000250620516273915,
+    "mem_addr_hd": 0.0009239888038073928,
+    "interaction": 0.00014015951815182998
+  },
+  "normalized_weights": {
+    "baseline_alu": 1.0,
+    "load_delta": 2.3082827180458514,
+    "store_delta": 2.0902755330356397,
+    "reg_hd": -0.35026328328719497,
+    "mem_data_hw": -0.39249499352197853,
+    "mem_data_hd": -0.1852694352411,
+    "mem_addr_hd": 0.683052155488328,
+    "interaction": 0.10361192753778141
+  },
+  "weight_vector": [
+    0.0013527353605184281,
+    0.0031224956547742117,
+    0.002827589626763816,
+    -0.000473813528793872,
+    -0.0005309418565636317,
+    -0.000250620516273915,
+    0.0009239888038073928,
+    0.00014015951815182998
+  ],
+  "training_metrics": {
+    "pearson_r": 0.43824525615819476,
+    "r_squared": 0.1920589045451625,
+    "rmse_volts": 0.005582078198313852
+  },
+  "condition_number": 156.48303224340043
+}

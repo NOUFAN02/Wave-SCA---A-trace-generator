@@ -1,0 +1,56 @@
+{
+  "project_name": "Instruction-Aware Statistical Power Leakage Analysis Framework for ARM Cortex-M0",
+  "version": "1.0.0",
+  "target_architecture": "ARM Cortex-M0 (ARMv6-M Thumb)",
+  "dataset": {
+    "traces_path": "data/trace_set_10k.npy",
+    "overview_trace_path": "data/overview_trace.npy",
+    "plaintexts_path": "data/plaintext_new.txt",
+    "total_traces": 10000,
+    "total_samples": 15000,
+    "data_type": "float64",
+    "sample_chunk_size": 500
+  },
+  "cpa_analysis": {
+    "default_train_traces": 2000,
+    "default_validation_traces": 8000,
+    "cryptographic_window": [
+      2000,
+      6500
+    ],
+    "sample_step": 2,
+    "byte0_peak_positive": 2285,
+    "byte0_peak_negative": 2324,
+    "alpha_significance": 0.05
+  },
+  "instruction_simulation": {
+    "samples_per_cycle": 15.6237,
+    "impulse_decay": 25.0,
+    "impulse_period": 39.0,
+    "model_weights": {
+      "baseline": 1.0,
+      "alu": 0.5,
+      "load": 2.0,
+      "store": 2.2,
+      "reg_hd": 0.8,
+      "mem_data_hw": 1.5,
+      "mem_data_hd": 1.2,
+      "mem_addr_hd": 0.4,
+      "interaction": 0.15
+    },
+    "firmware": "target_firmware/build/tiny_aes_m0_device.elf (tiny-AES-c, arm-none-eabi-gcc 7.2.1 -Os)",
+    "first_sbox_sample": 2286,
+    "timing_note": "Device build = tiny-AES-c gcc 7.2.1 -Os (target_firmware/build/tiny_aes_m0_device.elf): 1063 emulated cycles per round = 16608 samples per round (overview autocorrelation, all 9 round gaps 16608 +-1) -> 15.6237 samples/cycle, one uniform clock, first round-1 S-box lookup at overview sample 12286 (dataset 2286). CPA-landmark fits give 15.584 because loads/stores leak at different points of their pulse; that value is superseded. The legacy model_weights / impulse parameters below belong to the early hand-tuned model and are not used by the current simulator."
+  },
+  "recovered_key_hex": "CAFEBABE DEADBEAF CAFEBABE DEADBEAF",
+  "full_trace_simulator": {
+    "profile": "profiles/full_trace_simulator.npz",
+    "module": "framework/waveform/full_trace_simulator.py",
+    "build_script": "scripts/simulator/build_full_simulator.py",
+    "firmware": "target_firmware/build/tiny_aes_m0_device.elf",
+    "samples_per_cycle": 15.6237,
+    "dataset_offset_in_overview": 10000,
+    "round_period_samples": 16608,
+    "status_doc": "docs/PROJECT_STATUS.md"
+  }
+}
