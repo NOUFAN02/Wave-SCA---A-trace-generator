@@ -62,9 +62,7 @@ fixed key `CAFEBABEDEADBEAFCAFEBABEDEADBEAF`.
 │   ├── baseline/              #   ELMO (published coeffs) + ABBY-style baselines
 │   ├── timing/ ablation/ build_id/ demo/ reporting/
 ├── dashboard/                 # Streamlit apps (live model comparison, firmware demo)
-├── profiles/                  # Small pre-trained device profiles (*.npz) — tracked
-├── reports/
-│   └── mini_project_report/   # SoCSE LaTeX report (main.tex -> main.pdf) + figures
+├── profiles/                  # Small pre-trained device profiles (*.npz) — tracked  
 ├── target_firmware/           # tiny-AES-c builds (.elf) for Cortex-M0
 ├── results/                   # Generated caches/plots (git-ignored) + JSON summaries
 ├── data/                      # Measured dataset — NOT in git (see data/README.md)
